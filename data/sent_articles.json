@@ -115,6 +115,8 @@
     "https://arxiv.org/abs/2611.14940v2",
     "https://arxiv.org/abs/2611.22291v1",
     "https://arxiv.org/abs/2611.37395v1",
+    "https://arxiv.org/abs/2611.38347v1",
+    "https://arxiv.org/abs/2611.39425v1",
     "https://blog.cybozu.io/entry/2026/04/03/090000",
     "https://blog.cybozu.io/entry/2026/04/03/170000",
     "https://blog.cybozu.io/entry/2026/04/06/090000",
@@ -520,6 +522,7 @@
     "https://www.m3tech.blog/entry/2026/04/30/110000",
     "https://www.m3tech.blog/entry/qa2026",
     "https://yoshitake-1201.hatenablog.com/entry/2026/03/23/070000",
+    "https://yoshitake-1201.hatenablog.com/entry/2026/12/01/180000",
     "https://zenn.dev/135yshr/articles/78e3eb0a2a275a",
     "https://zenn.dev/20220227/articles/d08c1106d03628",
     "https://zenn.dev/38_38/articles/f9c9cfa0fa2482",
@@ -1015,6 +1018,7 @@
     "https://zenn.dev/karamem0/articles/2026_05_09_090000",
     "https://zenn.dev/kauche/articles/722e642a6692a1",
     "https://zenn.dev/kauche/articles/78c7ad781c8076",
+    "https://zenn.dev/kauche/articles/dbfa4dc0f6e619",
     "https://zenn.dev/kauche/articles/e748aa14bc7667",
     "https://zenn.dev/kawanode/articles/e3f2e44bc5de0e",
     "https://zenn.dev/kazeusagi/articles/0a1e5862a8d4d4",
@@ -1058,6 +1062,7 @@
     "https://zenn.dev/kitsune_ceo/articles/7995b9a2e92be5",
     "https://zenn.dev/kittybbit/articles/2067b0156124e2",
     "https://zenn.dev/kittybbit/articles/9194ffffcce311",
+    "https://zenn.dev/kiyoshisasano/articles/f0501b5837d9c7",
     "https://zenn.dev/kk_18_dot/articles/ai-check-should-pass-tests",
     "https://zenn.dev/km66616_eng/articles/132e2170c8f0c0",
     "https://zenn.dev/km66616_eng/articles/48f350655fdc92",
@@ -1113,9 +1118,11 @@
     "https://zenn.dev/libelab/articles/claude-company-day6",
     "https://zenn.dev/lil_ikeda/articles/md-testrun-input-screen-for-markdown-tests",
     "https://zenn.dev/lil_ikeda/articles/qa-gauge-01-llm-judges-test-sufficiency",
+    "https://zenn.dev/lincwell_inc/articles/ae23520b1edb18",
     "https://zenn.dev/lincwell_inc/articles/e8e288ee35f5b4",
     "https://zenn.dev/litalico/articles/20261029-test-with-ai",
     "https://zenn.dev/llmonmac/articles/test-review-subagent",
+    "https://zenn.dev/loach/articles/ai-ci-staged-testing",
     "https://zenn.dev/logdriven/articles/ai-filter-8-reviews-missed-katakana",
     "https://zenn.dev/logdriven/articles/sonnet5-tool-input-json-string",
     "https://zenn.dev/logdriven/books/verify-ai-written-code",
@@ -1178,6 +1185,7 @@
     "https://zenn.dev/matsutake_prgrm/articles/tests-passed-with-a-value-the-app-never-sends",
     "https://zenn.dev/matsutake_prgrm/articles/the-coincidence-promoted-a-wrong-explanation",
     "https://zenn.dev/matsutake_prgrm/articles/unit-tests-pass-but-broken",
+    "https://zenn.dev/mavericks/articles/e2e-blume-living-docs",
     "https://zenn.dev/mayumi_kondou/articles/0a2752c328c4c1",
     "https://zenn.dev/mayumi_kondou/articles/ad1682dc37209d",
     "https://zenn.dev/mediba/articles/8f9f3ae3fb17d9",
@@ -1305,6 +1313,7 @@
     "https://zenn.dev/nttdata_tech/articles/14a0528ac5c085",
     "https://zenn.dev/nttdata_tech/articles/2520a84d392c8e",
     "https://zenn.dev/nttdata_tech/articles/313886880cae85",
+    "https://zenn.dev/nttdata_tech/articles/459731683a88b8",
     "https://zenn.dev/nttdata_tech/articles/4d37b00b036dfe",
     "https://zenn.dev/nttdata_tech/articles/6fba7104f2bd8b",
     "https://zenn.dev/nttdata_tech/articles/7ae824594bd510",
@@ -1402,6 +1411,7 @@
     "https://zenn.dev/revo1290/articles/slicetest-between-unit-and-e2e",
     "https://zenn.dev/riko111/articles/5ec7158ba72dba",
     "https://zenn.dev/riko111/articles/97003febb578e9",
+    "https://zenn.dev/riko111/articles/f22a332f3655a7",
     "https://zenn.dev/rinov/books/3524fa1fc98f46",
     "https://zenn.dev/risa1123/articles/test-first-zenn-post",
     "https://zenn.dev/ritsuhayase/articles/049a2f6659e777",
@@ -1433,6 +1443,7 @@
     "https://zenn.dev/scalar_sol_blog/articles/scalar-sales-ai-07-qa-delivery",
     "https://zenn.dev/schottman13/articles/f17ea3b2c19cf0",
     "https://zenn.dev/scogr_tech/articles/e9d717ee5f1ece",
+    "https://zenn.dev/sdb_blog/articles/ooba-blog-009",
     "https://zenn.dev/seijitsu_kobo/articles/2f440c8c31eaf7",
     "https://zenn.dev/seiya_builds/articles/0dc7e1c476e8e9",
     "https://zenn.dev/septeni_japan/articles/5dbe25c5c99237",
@@ -1475,6 +1486,7 @@
     "https://zenn.dev/softbank/articles/6f98cf7c4ebfd3",
     "https://zenn.dev/sompojapan_dx/articles/19cfea1f5e6652",
     "https://zenn.dev/sompojapan_dx/articles/7a2de003e25e5f",
+    "https://zenn.dev/sompojapan_dx/articles/8ff7c3f360a9ad",
     "https://zenn.dev/sonicmoov/articles/7055dfbd571db4",
     "https://zenn.dev/sonicmoov/articles/design-standardization-project-collaboration",
     "https://zenn.dev/sorapenguin/articles/ai-agent-qa-story-2026-08",
@@ -1503,6 +1515,7 @@
     "https://zenn.dev/sutokei/articles/wait-two-seconds-short",
     "https://zenn.dev/sutokei/articles/workers-rate-limit-d1",
     "https://zenn.dev/suwash/articles/ai-assurance-enterprise-testing-strategy_20260526",
+    "https://zenn.dev/suwash/articles/pstack_20261129",
     "https://zenn.dev/suzuki_tech/articles/e90b94e1bce2cf",
     "https://zenn.dev/swdrk/articles/a18eca9e53d582",
     "https://zenn.dev/syncable_tech/articles/d06563db85204f",
@@ -1535,6 +1548,7 @@
     "https://zenn.dev/techbiz/articles/62981737621aa7",
     "https://zenn.dev/techquant/articles/extractor-precondition-independent-verifier",
     "https://zenn.dev/techstudiolab/articles/review-ai-generated-code-business-assumptions",
+    "https://zenn.dev/techu_jp/articles/6e5cfd25c94cb6",
     "https://zenn.dev/test123/articles/68b4c09066cae9",
     "https://zenn.dev/testsntips/articles/2a00737da2fc1b",
     "https://zenn.dev/testsntips/articles/4b7e0515b94129",
@@ -1695,6 +1709,7 @@
     "https://zenn.dev/yuninaka/articles/characterization-testing-blind-spot",
     "https://zenn.dev/yuralume/articles/4d66cd990ca5bc",
     "https://zenn.dev/yushiyamamoto/articles/ai-approval-bound-execution-security-2026",
+    "https://zenn.dev/yusuke_shiki/articles/codex-auto-review-model-cohort",
     "https://zenn.dev/yusuke_shiki/articles/dashboard-cost-without-freshness",
     "https://zenn.dev/yusuke_shiki/articles/ee2753984e4ca3",
     "https://zenn.dev/yutaka8484/articles/kobayashi-20261122-acceptance-criteria-genba",
@@ -1718,7 +1733,7 @@
     "https://zenn.dev/zoetaka38/articles/a5f0c8c3ea4156",
     "https://zenn.dev/zzzzzzz/articles/b6787a4be71109"
   ],
-  "last_checked": "2026-12-01T02:33:46.548415+00:00",
+  "last_checked": "2026-12-01T21:31:14.105314+00:00",
   "version": 2,
   "feeds": {
     "release-playwright": {
@@ -1733,9 +1748,10 @@
         "tag:github.com,2008:Repository/221981891/v1.64.0",
         "tag:github.com,2008:Repository/221981891/v1.64.1",
         "tag:github.com,2008:Repository/221981891/v1.65.0",
-        "tag:github.com,2008:Repository/221981891/v1.65.1"
+        "tag:github.com,2008:Repository/221981891/v1.65.1",
+        "tag:github.com,2008:Repository/221981891/v1.65.2"
       ],
-      "last_checked": "2026-11-13T23:40:18.538017+00:00"
+      "last_checked": "2026-12-01T21:31:14.758118+00:00"
     },
     "release-cypress": {
       "sent_guids": [
@@ -1754,9 +1770,10 @@
         "tag:github.com,2008:Repository/31629751/v16.2.0",
         "tag:github.com,2008:Repository/31629751/v16.2.1",
         "tag:github.com,2008:Repository/31629751/v16.3.0",
-        "tag:github.com,2008:Repository/31629751/v16.4.0"
+        "tag:github.com,2008:Repository/31629751/v16.4.0",
+        "tag:github.com,2008:Repository/31629751/v16.5.0"
       ],
-      "last_checked": "2026-12-01T02:33:47.689416+00:00"
+      "last_checked": "2026-12-01T21:31:15.181463+00:00"
     },
     "release-pytest": {
       "sent_guids": [
@@ -1818,18 +1835,22 @@
         "oai:arXiv.org:2605.15226v2",
         "oai:arXiv.org:2605.21347v5",
         "oai:arXiv.org:2606.06747v3",
+        "oai:arXiv.org:2606.08590v2",
         "oai:arXiv.org:2606.16364v3",
         "oai:arXiv.org:2607.00107v4",
         "oai:arXiv.org:2607.01494v2",
         "oai:arXiv.org:2607.06873v2",
         "oai:arXiv.org:2607.12101v2",
+        "oai:arXiv.org:2607.17686v2",
         "oai:arXiv.org:2607.25987v3",
         "oai:arXiv.org:2607.28591v3",
         "oai:arXiv.org:2608.01965v3",
         "oai:arXiv.org:2608.11095v2",
         "oai:arXiv.org:2608.11744v2",
         "oai:arXiv.org:2608.13077v2",
+        "oai:arXiv.org:2608.27086v3",
         "oai:arXiv.org:2609.04218v4",
+        "oai:arXiv.org:2609.10969v2",
         "oai:arXiv.org:2609.11076v5",
         "oai:arXiv.org:2609.21190v3",
         "oai:arXiv.org:2610.00890v2",
@@ -1841,6 +1862,7 @@
         "oai:arXiv.org:2610.38610v2",
         "oai:arXiv.org:2610.41263v2",
         "oai:arXiv.org:2611.01636v2",
+        "oai:arXiv.org:2611.03742v2",
         "oai:arXiv.org:2611.07442v2",
         "oai:arXiv.org:2611.08442v2",
         "oai:arXiv.org:2611.08681v2",
@@ -1973,9 +1995,25 @@
         "oai:arXiv.org:2611.36386v1",
         "oai:arXiv.org:2611.36733v1",
         "oai:arXiv.org:2611.36905v1",
-        "oai:arXiv.org:2611.37418v1"
+        "oai:arXiv.org:2611.37418v1",
+        "oai:arXiv.org:2611.38050v1",
+        "oai:arXiv.org:2611.38055v1",
+        "oai:arXiv.org:2611.38338v1",
+        "oai:arXiv.org:2611.38347v1",
+        "oai:arXiv.org:2611.38887v1",
+        "oai:arXiv.org:2611.38898v1",
+        "oai:arXiv.org:2611.39246v1",
+        "oai:arXiv.org:2611.40445v1",
+        "oai:arXiv.org:2611.40528v1",
+        "oai:arXiv.org:2611.40640v1",
+        "oai:arXiv.org:2611.40698v1",
+        "oai:arXiv.org:2611.41278v1",
+        "oai:arXiv.org:2611.41393v1",
+        "oai:arXiv.org:2611.41413v1",
+        "oai:arXiv.org:2611.41444v1",
+        "oai:arXiv.org:2611.41599v1"
       ],
-      "last_checked": "2026-11-30T11:51:53.568798+00:00"
+      "last_checked": "2026-12-01T21:32:01.176867+00:00"
     },
     "youtube-jasst": {
       "sent_guids": [
