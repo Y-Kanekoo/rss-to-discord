@@ -1828,6 +1828,7 @@
         "tag:github.com,2008:Repository/31629751/@cypress/webpack-dev-server-v6.2.1",
         "tag:github.com,2008:Repository/31629751/@cypress/webpack-dev-server-v6.2.2",
         "tag:github.com,2008:Repository/31629751/@cypress/webpack-dev-server-v6.2.3",
+        "tag:github.com,2008:Repository/31629751/@cypress/webpack-dev-server-v6.2.4",
         "tag:github.com,2008:Repository/31629751/v15.21.2",
         "tag:github.com,2008:Repository/31629751/v16.1.1",
         "tag:github.com,2008:Repository/31629751/v16.2.0",
@@ -1836,7 +1837,7 @@
         "tag:github.com,2008:Repository/31629751/v16.4.0",
         "tag:github.com,2008:Repository/31629751/v16.5.0"
       ],
-      "last_checked": "2026-12-03T19:39:40.304469+00:00"
+      "last_checked": "2026-12-05T01:53:52.972547+00:00"
     },
     "release-pytest": {
       "sent_guids": [
