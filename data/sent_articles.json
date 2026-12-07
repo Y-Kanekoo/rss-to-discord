@@ -287,6 +287,7 @@
     "https://note.com/ydn_/n/na2f7fa3b64e7",
     "https://note.com/ydn_/n/nd375fb4ede4d",
     "https://note.com/ydn_/n/nec734160fb82",
+    "https://note.com/ydn_/n/nf5e8da22eca8",
     "https://note.com/yumotsuyo/n/n04ed6869983e",
     "https://note.com/yumotsuyo/n/n11cfb6417331",
     "https://note.com/yumotsuyo/n/n25abba3b90bd",
@@ -351,6 +352,7 @@
     "https://qiita.com/akihidem/items/6e7d55c8d59b3e5526e8",
     "https://qiita.com/daikou223/items/664f60ab8232b51a2d26",
     "https://qiita.com/daikou223/items/bb50627a899ef1dc2da8",
+    "https://qiita.com/dsol_yoshimura/items/5ecb0829bee4aa040ee0",
     "https://qiita.com/engchina/items/94d33d0f1e4bf91cac01",
     "https://qiita.com/engchina/items/e0049b71d34a6c53d3d5",
     "https://qiita.com/fd_ai_teacher/items/7023eb67489994307ec4",
@@ -369,6 +371,7 @@
     "https://qiita.com/manabi_biyori/items/8b96994de4ddf9d9a894",
     "https://qiita.com/msalvador/items/c1347a802d4f7681a83a",
     "https://qiita.com/otk_m_1649/items/abc702b67e6c3059b365",
+    "https://qiita.com/otk_m_1649/items/cd494192b43c676e5a7b",
     "https://qiita.com/realbios/items/a33587f762bbd22e412d",
     "https://qiita.com/ryucciarati/items/601836f5840258cd5554",
     "https://qiita.com/ryucciarati/items/bd829d66839de21ef8b4",
@@ -475,6 +478,7 @@
     "https://sqripts.com/?p=106657",
     "https://sqripts.com/?p=106661",
     "https://tech-blog.tabelog.com/entry/advent-calendar-20261202",
+    "https://tech-blog.tabelog.com/entry/advent-calendar-20261207",
     "https://tech-blog.tabelog.com/entry/ai-e2e-test-autonomous-generation",
     "https://tech-blog.tabelog.com/entry/connecting-qa-data-for-ai-driven-test-repair",
     "https://tech-blog.tabelog.com/entry/sqip-2026-tabelog-qa",
@@ -553,6 +557,7 @@
     "https://zenn.dev/135yshr/articles/78e3eb0a2a275a",
     "https://zenn.dev/20220227/articles/d08c1106d03628",
     "https://zenn.dev/38_38/articles/f9c9cfa0fa2482",
+    "https://zenn.dev/38koo/articles/668b93e0b4ad1a",
     "https://zenn.dev/3su3/articles/c2b816d85261b2",
     "https://zenn.dev/417/articles/ai-era-domain-knowledge-placement",
     "https://zenn.dev/444444442/articles/8d4358d05169b4",
@@ -1828,7 +1833,7 @@
     "https://zenn.dev/zoetaka38/articles/a5f0c8c3ea4156",
     "https://zenn.dev/zzzzzzz/articles/b6787a4be71109"
   ],
-  "last_checked": "2026-12-06T17:59:22.804627+00:00",
+  "last_checked": "2026-12-07T00:22:18.108139+00:00",
   "version": 2,
   "feeds": {
     "release-playwright": {
