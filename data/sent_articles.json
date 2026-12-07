@@ -142,6 +142,7 @@
     "https://developers.freee.co.jp/entry/freee-qa-advent-calendar2026-day2",
     "https://developers.freee.co.jp/entry/freee-qa-advent-calendar2026-day3",
     "https://developers.freee.co.jp/entry/freee-qa-advent-calendar2026-day5",
+    "https://developers.freee.co.jp/entry/freee-qa-advent-calendar2026-day7",
     "https://goyoki.hatenablog.com/entry/2026/04/13/234721",
     "https://goyoki.hatenablog.com/entry/2026/04/26/170750",
     "https://goyoki.hatenablog.com/entry/2026/05/16/013836",
@@ -239,6 +240,7 @@
     "https://note.com/magicpod/n/n0e661e0a2d47",
     "https://note.com/magicpod/n/n1214ec0e02cb",
     "https://note.com/magicpod/n/nf2e4bdfd8412",
+    "https://note.com/mark_hillfield/n/n6d7c5352074e",
     "https://note.com/mijinkosama/n/nc13bc8aa4e97",
     "https://note.com/ms_tsu_tsu/n/n058d9244446a",
     "https://note.com/ms_tsu_tsu/n/n163c5190c2e6",
@@ -315,6 +317,7 @@
     "https://qiita.com/0903osa/items/9545b46aa29fc3676553",
     "https://qiita.com/0903osa/items/e9f2dc5906c9c0ac635c",
     "https://qiita.com/Archie_notes/items/0ad98d397d89907af2cc",
+    "https://qiita.com/Autest/items/93ec9d0297620b188942",
     "https://qiita.com/BEETLE1101/items/6077396532c02cbc7407",
     "https://qiita.com/BEETLE1101/items/7e12f70063135c7b4945",
     "https://qiita.com/BeginnerTK/items/700c87f46d612bb08382",
@@ -446,6 +449,7 @@
     "https://speakerdeck.com/ishikawafyu/professional-engineer-education-in-the-llm-era-insights-from-the-topse-program",
     "https://speakerdeck.com/makky_tyuyan/jasstniguan-warukotodebian-watutaren-sheng-guan-number-jasstnano",
     "https://speakerdeck.com/masasuna/qa-enjinia-mo-domein-kudou-sekkei-o-manabu-imi",
+    "https://speakerdeck.com/mineo_matsuya/ai-niyoru-jiritsutekina-tesuto-jikkou-no-genzaichi-pptx",
     "https://speakerdeck.com/mineo_matsuya/jidouka-no-saki-tesuto-jiritsuka-ni-muke-te-pptx",
     "https://speakerdeck.com/mineo_matsuya/rethinking-the-fundamentals-of-testing-in-the-ai-era",
     "https://speakerdeck.com/mineo_matsuya/vlm-test-execution-agent-for-running-manual-test-cases-as-is",
@@ -1833,7 +1837,7 @@
     "https://zenn.dev/zoetaka38/articles/a5f0c8c3ea4156",
     "https://zenn.dev/zzzzzzz/articles/b6787a4be71109"
   ],
-  "last_checked": "2026-12-07T00:22:18.108139+00:00",
+  "last_checked": "2026-12-07T08:38:15.752641+00:00",
   "version": 2,
   "feeds": {
     "release-playwright": {
@@ -1938,6 +1942,7 @@
         "oai:arXiv.org:2511.21878v4",
         "oai:arXiv.org:2512.14475v2",
         "oai:arXiv.org:2602.13377v2",
+        "oai:arXiv.org:2602.21253v5",
         "oai:arXiv.org:2603.05026v4",
         "oai:arXiv.org:2604.07789v4",
         "oai:arXiv.org:2604.10350v2",
@@ -2136,6 +2141,7 @@
         "oai:arXiv.org:2612.01631v1",
         "oai:arXiv.org:2612.01657v1",
         "oai:arXiv.org:2612.02421v1",
+        "oai:arXiv.org:2612.02421v2",
         "oai:arXiv.org:2612.02506v1",
         "oai:arXiv.org:2612.02507v1",
         "oai:arXiv.org:2612.02516v1",
@@ -2157,9 +2163,12 @@
         "oai:arXiv.org:2612.05893v1",
         "oai:arXiv.org:2612.05991v1",
         "oai:arXiv.org:2612.06013v1",
-        "oai:arXiv.org:2612.06203v1"
+        "oai:arXiv.org:2612.06203v1",
+        "oai:arXiv.org:2612.06816v1",
+        "oai:arXiv.org:2612.06859v1",
+        "oai:arXiv.org:2612.07307v1"
       ],
-      "last_checked": "2026-12-04T10:20:18.706045+00:00"
+      "last_checked": "2026-12-07T08:38:28.673501+00:00"
     },
     "youtube-jasst": {
       "sent_guids": [
