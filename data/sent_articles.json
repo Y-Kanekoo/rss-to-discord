@@ -168,6 +168,7 @@
     "https://magicpod.com/blog/qa-success-panel-3/",
     "https://magicpod.com/blog/technology-promotion/",
     "https://magicpod.com/blog/testcase-review-idea/",
+    "https://magicpod.com/blog/try-cloud-real-device/",
     "https://magicpod.com/blog/what-is-agentic-testing/",
     "https://mejiro8.hatenablog.com/entry/2026/05/28/235146",
     "https://mejiro8.hatenablog.com/entry/2026/06/09/233100",
@@ -239,6 +240,7 @@
     "https://note.com/kubopi/n/na8bd54baeb82",
     "https://note.com/magicpod/n/n0e661e0a2d47",
     "https://note.com/magicpod/n/n1214ec0e02cb",
+    "https://note.com/magicpod/n/n9358e7df0fcb",
     "https://note.com/magicpod/n/nf2e4bdfd8412",
     "https://note.com/mark_hillfield/n/n6d7c5352074e",
     "https://note.com/mijinkosama/n/nc13bc8aa4e97",
@@ -395,6 +397,7 @@
     "https://qiita.com/tony_stark/items/8a869e508f85c75f8574",
     "https://qiita.com/tyamada22/items/021de2e09cdda239f24c",
     "https://qiita.com/tyamada22/items/d2504129b85b768ff584",
+    "https://qiita.com/y0us91/items/0d99ee357db7382a43b9",
     "https://qiita.com/y0us91/items/1ba7017a1d1092d9cef6",
     "https://qiita.com/y0us91/items/2feffd2cc6c672717973",
     "https://qiita.com/y0us91/items/3a9595e3c1e1d5c74e9c",
@@ -1208,6 +1211,7 @@
     "https://zenn.dev/lincwell_inc/articles/e8e288ee35f5b4",
     "https://zenn.dev/litalico/articles/1e75a172425dbb",
     "https://zenn.dev/litalico/articles/20261029-test-with-ai",
+    "https://zenn.dev/litalico/articles/ad094f47980855",
     "https://zenn.dev/llmonmac/articles/test-review-subagent",
     "https://zenn.dev/loach/articles/ai-ci-staged-testing",
     "https://zenn.dev/loach/articles/ai-development-when-to-stop",
@@ -1554,6 +1558,7 @@
     "https://zenn.dev/sharedan/articles/126ce186ebcbc8",
     "https://zenn.dev/sheep431/articles/25c2b37417a8d8",
     "https://zenn.dev/shin2738/articles/970e57aed6c1b1",
+    "https://zenn.dev/shinagawa_web/articles/agent-pr-auto-merge",
     "https://zenn.dev/shinkano/articles/4ad88d17e435d8",
     "https://zenn.dev/shinsei99/articles/bracket-row-is-subtotal-or-item",
     "https://zenn.dev/shinsei99/articles/city-name-split-gun-trap",
@@ -1855,7 +1860,7 @@
     "https://zenn.dev/zoetaka38/articles/a5f0c8c3ea4156",
     "https://zenn.dev/zzzzzzz/articles/b6787a4be71109"
   ],
-  "last_checked": "2026-12-07T23:00:45.307683+00:00",
+  "last_checked": "2026-12-08T08:18:26.212093+00:00",
   "version": 2,
   "feeds": {
     "release-playwright": {
