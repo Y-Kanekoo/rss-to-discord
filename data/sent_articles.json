@@ -1902,9 +1902,10 @@
         "tag:github.com,2008:Repository/31629751/v16.2.1",
         "tag:github.com,2008:Repository/31629751/v16.3.0",
         "tag:github.com,2008:Repository/31629751/v16.4.0",
-        "tag:github.com,2008:Repository/31629751/v16.5.0"
+        "tag:github.com,2008:Repository/31629751/v16.5.0",
+        "tag:github.com,2008:Repository/31629751/v16.5.1"
       ],
-      "last_checked": "2026-12-05T10:53:45.761510+00:00"
+      "last_checked": "2026-12-08T20:33:55.462912+00:00"
     },
     "release-pytest": {
       "sent_guids": [
@@ -1998,6 +1999,7 @@
         "oai:arXiv.org:2610.10258v2",
         "oai:arXiv.org:2610.16067v3",
         "oai:arXiv.org:2610.17197v3",
+        "oai:arXiv.org:2610.27977v2",
         "oai:arXiv.org:2610.36570v2",
         "oai:arXiv.org:2610.38214v2",
         "oai:arXiv.org:2610.38610v2",
@@ -2127,6 +2129,7 @@
         "oai:arXiv.org:2611.32636v1",
         "oai:arXiv.org:2611.32973v1",
         "oai:arXiv.org:2611.33396v1",
+        "oai:arXiv.org:2611.33639v2",
         "oai:arXiv.org:2611.34202v1",
         "oai:arXiv.org:2611.34617v1",
         "oai:arXiv.org:2611.35036v1",
@@ -2180,6 +2183,7 @@
         "oai:arXiv.org:2612.04419v1",
         "oai:arXiv.org:2612.04613v1",
         "oai:arXiv.org:2612.04826v1",
+        "oai:arXiv.org:2612.04826v2",
         "oai:arXiv.org:2612.05131v1",
         "oai:arXiv.org:2612.05192v1",
         "oai:arXiv.org:2612.05832v1",
@@ -2189,9 +2193,21 @@
         "oai:arXiv.org:2612.06203v1",
         "oai:arXiv.org:2612.06816v1",
         "oai:arXiv.org:2612.06859v1",
-        "oai:arXiv.org:2612.07307v1"
+        "oai:arXiv.org:2612.07307v1",
+        "oai:arXiv.org:2612.07307v2",
+        "oai:arXiv.org:2612.08369v1",
+        "oai:arXiv.org:2612.08845v1",
+        "oai:arXiv.org:2612.08991v1",
+        "oai:arXiv.org:2612.09169v1",
+        "oai:arXiv.org:2612.09322v1",
+        "oai:arXiv.org:2612.09477v1",
+        "oai:arXiv.org:2612.09483v1",
+        "oai:arXiv.org:2612.11061v1",
+        "oai:arXiv.org:2612.11345v1",
+        "oai:arXiv.org:2612.11350v1",
+        "oai:arXiv.org:2612.11515v1"
       ],
-      "last_checked": "2026-12-07T08:38:28.673501+00:00"
+      "last_checked": "2026-12-08T20:34:28.841085+00:00"
     },
     "youtube-jasst": {
       "sent_guids": [
