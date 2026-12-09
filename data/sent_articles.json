@@ -380,6 +380,7 @@
     "https://qiita.com/otk_m_1649/items/abc702b67e6c3059b365",
     "https://qiita.com/otk_m_1649/items/cd494192b43c676e5a7b",
     "https://qiita.com/realbios/items/a33587f762bbd22e412d",
+    "https://qiita.com/rymetry/items/a087bdcba9f7d944cc34",
     "https://qiita.com/ryucciarati/items/601836f5840258cd5554",
     "https://qiita.com/ryucciarati/items/bd829d66839de21ef8b4",
     "https://qiita.com/s_horikoshi/items/0a11f6bb0a5c264b735e",
@@ -788,6 +789,7 @@
     "https://zenn.dev/corone/articles/4c1acfb3e48a69",
     "https://zenn.dev/corone/articles/codex-multiagent-astra-cost",
     "https://zenn.dev/cotty/articles/f45fb67502b5c0",
+    "https://zenn.dev/counterworks/articles/quality-in-the-age-of-free-implementation",
     "https://zenn.dev/crebo_tech/articles/004-circa-input-architecture",
     "https://zenn.dev/ctenopoma/articles/opt-prod-1-1-map",
     "https://zenn.dev/ctenopoma/articles/opt-prod-1-2-testing",
@@ -1102,6 +1104,7 @@
     "https://zenn.dev/karamem0/articles/2026_05_09_090000",
     "https://zenn.dev/kauche/articles/722e642a6692a1",
     "https://zenn.dev/kauche/articles/78c7ad781c8076",
+    "https://zenn.dev/kauche/articles/c8f4b762ee60bf",
     "https://zenn.dev/kauche/articles/dbfa4dc0f6e619",
     "https://zenn.dev/kauche/articles/e748aa14bc7667",
     "https://zenn.dev/kawahara_dev/articles/fb84f2597a02c4",
@@ -1441,6 +1444,7 @@
     "https://zenn.dev/omeroid/articles/df728f3a985b8e",
     "https://zenn.dev/omnikros/books/inspect-ai-written-code",
     "https://zenn.dev/oni_ch_dev/articles/legacy-servlet-untestable-seam",
+    "https://zenn.dev/orbits/articles/screaming-frog---ui----web------python",
     "https://zenn.dev/orbits/articles/web---------------404-noindex---title",
     "https://zenn.dev/orca_forge/articles/1650-tests-pass-but-breaks",
     "https://zenn.dev/orca_forge/articles/test-bench-8-to-19-of-19",
@@ -1744,6 +1748,7 @@
     "https://zenn.dev/ukintech/articles/jsx-japanese-stray-space",
     "https://zenn.dev/ukir/articles/0627f644b14a3f",
     "https://zenn.dev/unite_techblog/articles/0e443128d646b7",
+    "https://zenn.dev/unite_techblog/articles/eb999991508584",
     "https://zenn.dev/untactit/articles/9e7ed2a4c5f818",
     "https://zenn.dev/urario/articles/deterministic-output",
     "https://zenn.dev/urario/articles/tests-that-pass",
@@ -1860,7 +1865,7 @@
     "https://zenn.dev/zoetaka38/articles/a5f0c8c3ea4156",
     "https://zenn.dev/zzzzzzz/articles/b6787a4be71109"
   ],
-  "last_checked": "2026-12-08T08:18:26.212093+00:00",
+  "last_checked": "2026-12-09T05:54:43.587071+00:00",
   "version": 2,
   "feeds": {
     "release-playwright": {
@@ -1885,7 +1890,9 @@
         "tag:github.com,2008:Repository/31629751/@cypress/puppeteer-v0.1.10",
         "tag:github.com,2008:Repository/31629751/@cypress/puppeteer-v1.0.0",
         "tag:github.com,2008:Repository/31629751/@cypress/puppeteer-v2.0.0",
+        "tag:github.com,2008:Repository/31629751/@cypress/react-v10.0.2",
         "tag:github.com,2008:Repository/31629751/@cypress/vite-plugin-cypress-esm-v2.0.1",
+        "tag:github.com,2008:Repository/31629751/@cypress/vue-v7.0.2",
         "tag:github.com,2008:Repository/31629751/@cypress/webpack-batteries-included-preprocessor-v5.0.1",
         "tag:github.com,2008:Repository/31629751/@cypress/webpack-dev-server-v6.1.0",
         "tag:github.com,2008:Repository/31629751/@cypress/webpack-dev-server-v6.1.1",
@@ -1905,7 +1912,7 @@
         "tag:github.com,2008:Repository/31629751/v16.5.0",
         "tag:github.com,2008:Repository/31629751/v16.5.1"
       ],
-      "last_checked": "2026-12-08T20:33:55.462912+00:00"
+      "last_checked": "2026-12-09T05:54:46.769425+00:00"
     },
     "release-pytest": {
       "sent_guids": [
@@ -1958,6 +1965,7 @@
       "sent_guids": [
         "oai:arXiv.org:2406.15877v5",
         "oai:arXiv.org:2504.15564v4",
+        "oai:arXiv.org:2504.20093v2",
         "oai:arXiv.org:2506.07419v2",
         "oai:arXiv.org:2507.10182v2",
         "oai:arXiv.org:2509.01612v2",
@@ -1985,6 +1993,7 @@
         "oai:arXiv.org:2607.25695v2",
         "oai:arXiv.org:2607.25987v3",
         "oai:arXiv.org:2607.28591v3",
+        "oai:arXiv.org:2607.29422v2",
         "oai:arXiv.org:2608.01965v3",
         "oai:arXiv.org:2608.11095v2",
         "oai:arXiv.org:2608.11744v2",
@@ -2006,6 +2015,7 @@
         "oai:arXiv.org:2610.41263v2",
         "oai:arXiv.org:2611.01636v2",
         "oai:arXiv.org:2611.03742v2",
+        "oai:arXiv.org:2611.06358v2",
         "oai:arXiv.org:2611.07442v2",
         "oai:arXiv.org:2611.08442v2",
         "oai:arXiv.org:2611.08681v2",
@@ -2164,6 +2174,7 @@
         "oai:arXiv.org:2612.00612v1",
         "oai:arXiv.org:2612.01009v1",
         "oai:arXiv.org:2612.01207v1",
+        "oai:arXiv.org:2612.01540v2",
         "oai:arXiv.org:2612.01631v1",
         "oai:arXiv.org:2612.01657v1",
         "oai:arXiv.org:2612.02421v1",
@@ -2195,6 +2206,7 @@
         "oai:arXiv.org:2612.06859v1",
         "oai:arXiv.org:2612.07307v1",
         "oai:arXiv.org:2612.07307v2",
+        "oai:arXiv.org:2612.07307v3",
         "oai:arXiv.org:2612.08369v1",
         "oai:arXiv.org:2612.08845v1",
         "oai:arXiv.org:2612.08991v1",
@@ -2205,9 +2217,18 @@
         "oai:arXiv.org:2612.11061v1",
         "oai:arXiv.org:2612.11345v1",
         "oai:arXiv.org:2612.11350v1",
-        "oai:arXiv.org:2612.11515v1"
+        "oai:arXiv.org:2612.11515v1",
+        "oai:arXiv.org:2612.11767v1",
+        "oai:arXiv.org:2612.11826v1",
+        "oai:arXiv.org:2612.11837v1",
+        "oai:arXiv.org:2612.11850v1",
+        "oai:arXiv.org:2612.11858v1",
+        "oai:arXiv.org:2612.12168v1",
+        "oai:arXiv.org:2612.12464v1",
+        "oai:arXiv.org:2612.12648v1",
+        "oai:arXiv.org:2612.13254v1"
       ],
-      "last_checked": "2026-12-08T20:34:28.841085+00:00"
+      "last_checked": "2026-12-09T05:55:18.604095+00:00"
     },
     "youtube-jasst": {
       "sent_guids": [
