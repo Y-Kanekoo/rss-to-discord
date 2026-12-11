@@ -139,6 +139,7 @@
     "https://blog.cybozu.io/entry/2026/07/27/170000",
     "https://blog.cybozu.io/entry/2026/08/03/113000",
     "https://blog.dashi-no-ajiwai.net/entry/2026/08/08/122229",
+    "https://developers.freee.co.jp/entry/freee-qa-advent-calendar2026-day10",
     "https://developers.freee.co.jp/entry/freee-qa-advent-calendar2026-day2",
     "https://developers.freee.co.jp/entry/freee-qa-advent-calendar2026-day3",
     "https://developers.freee.co.jp/entry/freee-qa-advent-calendar2026-day5",
@@ -821,6 +822,7 @@
     "https://zenn.dev/dazoyee/articles/852ec7128c78a1",
     "https://zenn.dev/deepgroove_blog/articles/023b2a29494f27",
     "https://zenn.dev/deepgroove_blog/articles/4df0cde432ae03",
+    "https://zenn.dev/deepgroove_blog/articles/86d587e8fac074",
     "https://zenn.dev/deepgroove_blog/articles/b966c15257836c",
     "https://zenn.dev/deepgroove_blog/articles/fe61efd1f2ed80",
     "https://zenn.dev/dely_jp/articles/e2bc2f38f2f337",
@@ -867,6 +869,7 @@
     "https://zenn.dev/explaza/articles/f9db1be2dc5a4c",
     "https://zenn.dev/ferretcode/articles/fixing-e2e-without-touching-app",
     "https://zenn.dev/finatext/articles/1823a019925c1f",
+    "https://zenn.dev/finatext/articles/snowflake-app-runtime-e2etest",
     "https://zenn.dev/fitness_densuke/articles/2026-11-14-let-ai-verify",
     "https://zenn.dev/fitness_densuke/articles/2026-11-25-decide-what-to-check-against",
     "https://zenn.dev/fivot/articles/4ad88d17e435d8",
@@ -878,6 +881,7 @@
     "https://zenn.dev/flinters_blog/articles/23dec74646d902",
     "https://zenn.dev/flip451/articles/sotohe-test-obligation-gate",
     "https://zenn.dev/freddiefujiwara/articles/abnormal-and-property-tests",
+    "https://zenn.dev/freddiefujiwara/articles/e2e-ai-explore-every-morning",
     "https://zenn.dev/freddiefujiwara/articles/lean-proofs-for-all-inputs",
     "https://zenn.dev/frontendflat/articles/automated-test-size-tradeoff",
     "https://zenn.dev/frontline/articles/3a912df20d9210",
@@ -950,6 +954,7 @@
     "https://zenn.dev/hackbox_ai/articles/0d04112d363a1b",
     "https://zenn.dev/hacobell_dev/articles/frontend-replace-ai-test-design",
     "https://zenn.dev/hakaru_design/articles/094b327dc35568",
+    "https://zenn.dev/halnex/articles/cdc-insert-row-count",
     "https://zenn.dev/halnex/articles/cdc-same-key-replay",
     "https://zenn.dev/halnex/articles/e29159ce512e50",
     "https://zenn.dev/halnex/articles/test-data-workbench-intro",
@@ -1217,6 +1222,8 @@
     "https://zenn.dev/kuroniku_qa/articles/4dddf2cadd8e9e",
     "https://zenn.dev/kuu_dqx/books/tests-that-test-nothing",
     "https://zenn.dev/kyusuya/articles/fuzz-battle-invariants",
+    "https://zenn.dev/kyusuya/articles/godot-button-signal-vs-click",
+    "https://zenn.dev/kyusuya/articles/side-swap-is-not-enough",
     "https://zenn.dev/laicaiapp/articles/31ee4296be20f4",
     "https://zenn.dev/laicaiapp/articles/37f8a3807cf2a4",
     "https://zenn.dev/laicaiapp/articles/49a6f5697eab1a",
@@ -1231,6 +1238,7 @@
     "https://zenn.dev/lincwell_inc/articles/e8e288ee35f5b4",
     "https://zenn.dev/litalico/articles/1e75a172425dbb",
     "https://zenn.dev/litalico/articles/20261029-test-with-ai",
+    "https://zenn.dev/litalico/articles/47a7c972645bbe",
     "https://zenn.dev/litalico/articles/5e5ee73ec2815d",
     "https://zenn.dev/litalico/articles/ad094f47980855",
     "https://zenn.dev/llmonmac/articles/test-review-subagent",
@@ -1243,6 +1251,7 @@
     "https://zenn.dev/loglass/articles/54c4f9688dab9f",
     "https://zenn.dev/loglass/articles/b6c1a24c7e4759",
     "https://zenn.dev/loglass/articles/ef099b123153cf",
+    "https://zenn.dev/luizfigueiredo/articles/4e9fd27327df3a",
     "https://zenn.dev/luizfigueiredo/articles/d9dfd85dda6c64",
     "https://zenn.dev/lux123/articles/9ed63128152e3e",
     "https://zenn.dev/lxdesign_blog/articles/c57e8c62404005",
@@ -1772,6 +1781,7 @@
     "https://zenn.dev/ukintech/articles/jsx-japanese-stray-space",
     "https://zenn.dev/ukir/articles/0627f644b14a3f",
     "https://zenn.dev/unite_techblog/articles/0e443128d646b7",
+    "https://zenn.dev/unite_techblog/articles/249ec1b57e3535",
     "https://zenn.dev/unite_techblog/articles/eb999991508584",
     "https://zenn.dev/untactit/articles/9e7ed2a4c5f818",
     "https://zenn.dev/urario/articles/deterministic-output",
@@ -1865,6 +1875,7 @@
     "https://zenn.dev/yusuke_shiki/articles/depcruise-missing-package",
     "https://zenn.dev/yusuke_shiki/articles/ee2753984e4ca3",
     "https://zenn.dev/yusuke_shiki/articles/eval-113-matches-zero-coverage",
+    "https://zenn.dev/yusuke_shiki/articles/failed-case-matching-sample",
     "https://zenn.dev/yusuke_shiki/articles/impact-report-evidence-boundary",
     "https://zenn.dev/yusuke_shiki/articles/json-order-input-digest",
     "https://zenn.dev/yusuke_shiki/articles/python-datetime-utc-overflow",
@@ -1892,7 +1903,7 @@
     "https://zenn.dev/zoetaka38/articles/a5f0c8c3ea4156",
     "https://zenn.dev/zzzzzzz/articles/b6787a4be71109"
   ],
-  "last_checked": "2026-12-10T09:47:38.982443+00:00",
+  "last_checked": "2026-12-11T03:36:54.765940+00:00",
   "version": 2,
   "feeds": {
     "release-playwright": {
@@ -1908,9 +1919,10 @@
         "tag:github.com,2008:Repository/221981891/v1.64.1",
         "tag:github.com,2008:Repository/221981891/v1.65.0",
         "tag:github.com,2008:Repository/221981891/v1.65.1",
-        "tag:github.com,2008:Repository/221981891/v1.65.2"
+        "tag:github.com,2008:Repository/221981891/v1.65.2",
+        "tag:github.com,2008:Repository/221981891/v1.66.0"
       ],
-      "last_checked": "2026-12-01T21:31:14.758118+00:00"
+      "last_checked": "2026-12-11T03:36:55.568893+00:00"
     },
     "release-cypress": {
       "sent_guids": [
@@ -1984,9 +1996,10 @@
         "tag:github.com,2008:Repository/276414382/v1.65.0",
         "tag:github.com,2008:Repository/276414382/v1.65.1",
         "tag:github.com,2008:Repository/276414382/v1.65.2",
-        "tag:github.com,2008:Repository/276414382/v1.65.3"
+        "tag:github.com,2008:Repository/276414382/v1.65.3",
+        "tag:github.com,2008:Repository/276414382/v1.66.0"
       ],
-      "last_checked": "2026-12-02T17:34:54.483844+00:00"
+      "last_checked": "2026-12-11T03:36:58.049600+00:00"
     },
     "arxiv-testing": {
       "sent_guids": [
