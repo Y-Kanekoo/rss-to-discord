@@ -881,6 +881,7 @@
     "https://zenn.dev/dog_dog_3dog/articles/b835322e1bfb8e",
     "https://zenn.dev/dog_dog_3dog/articles/ed800fbd8c4793",
     "https://zenn.dev/dokokade/articles/8d7756c7056a24",
+    "https://zenn.dev/dosan/articles/d5ba85f4454c36",
     "https://zenn.dev/dress_code/articles/113cf87a4b76e6",
     "https://zenn.dev/dress_code/articles/4df9132fc28b4f",
     "https://zenn.dev/dress_code/articles/fe01d8baae2aa8",
@@ -1105,6 +1106,7 @@
     "https://zenn.dev/izooo/articles/4bb74f42c3441d",
     "https://zenn.dev/j_sakamoto/articles/ad08773420bd2e",
     "https://zenn.dev/jackey_watawata/articles/c234d0bf252c87",
+    "https://zenn.dev/jackey_watawata/articles/cc2ca58d73f1c2",
     "https://zenn.dev/jadaq/articles/e613624871125a",
     "https://zenn.dev/jam0824/articles/58f8056fb80b03",
     "https://zenn.dev/jam0824/articles/6c236656e7bbdf",
@@ -1558,6 +1560,7 @@
     "https://zenn.dev/okuyam2y/articles/verify-llm-findings-before-fixing",
     "https://zenn.dev/omeroid/articles/df728f3a985b8e",
     "https://zenn.dev/omnikros/books/inspect-ai-written-code",
+    "https://zenn.dev/omochihashi/articles/912d1a3f4c4fcf",
     "https://zenn.dev/oni_ch_dev/articles/legacy-servlet-untestable-seam",
     "https://zenn.dev/orbits/articles/screaming-frog---ui----web------python",
     "https://zenn.dev/orbits/articles/web---------------404-noindex---title",
@@ -1575,6 +1578,7 @@
     "https://zenn.dev/oursship/articles/ec338c9c2b71b9",
     "https://zenn.dev/outloukick777/articles/ai-weekly-test-001",
     "https://zenn.dev/oyajico/articles/cc7e35a9e36c30",
+    "https://zenn.dev/pachat_jeff/articles/636333c4537630",
     "https://zenn.dev/pacific_creator/articles/0a6f307f545a23",
     "https://zenn.dev/pacific_creator/articles/96d74391256936",
     "https://zenn.dev/paledde/articles/2ea792d4dff7d1",
@@ -1864,6 +1868,7 @@
     "https://zenn.dev/trustdock/articles/e5fef73a67382d",
     "https://zenn.dev/ts/articles/aws-emulator-cognito-local",
     "https://zenn.dev/tsukimi_soba/articles/def-beyond-coding",
+    "https://zenn.dev/tsukimi_soba/articles/exe-e2e-playwright-ai-testing",
     "https://zenn.dev/tsukimi_soba/articles/exe-how-to-improve-quality-first-step",
     "https://zenn.dev/tsukimi_soba/articles/exe-long-term-quality-improvement",
     "https://zenn.dev/tsukimi_soba/articles/exe-short-term-quality-improvement",
@@ -2018,7 +2023,7 @@
     "https://zenn.dev/zoetaka38/articles/a5f0c8c3ea4156",
     "https://zenn.dev/zzzzzzz/articles/b6787a4be71109"
   ],
-  "last_checked": "2026-12-17T10:04:44.643353+00:00",
+  "last_checked": "2026-12-17T21:19:35.520710+00:00",
   "version": 2,
   "feeds": {
     "release-playwright": {
