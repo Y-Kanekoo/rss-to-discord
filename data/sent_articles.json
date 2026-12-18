@@ -2040,9 +2040,10 @@
         "tag:github.com,2008:Repository/221981891/v1.65.0",
         "tag:github.com,2008:Repository/221981891/v1.65.1",
         "tag:github.com,2008:Repository/221981891/v1.65.2",
-        "tag:github.com,2008:Repository/221981891/v1.66.0"
+        "tag:github.com,2008:Repository/221981891/v1.66.0",
+        "tag:github.com,2008:Repository/221981891/v1.66.1"
       ],
-      "last_checked": "2026-12-11T03:36:55.568893+00:00"
+      "last_checked": "2026-12-18T00:46:40.753011+00:00"
     },
     "release-cypress": {
       "sent_guids": [
