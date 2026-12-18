@@ -555,6 +555,7 @@
     "https://tech.smarthr.jp/entry/2026/11/30/132234",
     "https://tech.smarthr.jp/entry/2026/12/03/100000_1",
     "https://tech.smarthr.jp/entry/2026/12/03/100100",
+    "https://tech.smarthr.jp/entry/2026/12/18/180826",
     "https://tech.smarthr.jp/entry/qa_summit",
     "https://tech.yappli.io/entry/apitestautomation",
     "https://tech.yappli.io/entry/create-e2e-test-with-claude-code",
@@ -949,6 +950,7 @@
     "https://zenn.dev/fujiritsu/articles/a547594c955449",
     "https://zenn.dev/fujishu/articles/daf10672b7e975",
     "https://zenn.dev/fujishu/articles/e5791afa6f215f",
+    "https://zenn.dev/fukuda_mixtend/articles/4ad019780adee0",
     "https://zenn.dev/fuyu/articles/6e42367390c963",
     "https://zenn.dev/gachigachi/articles/performance-goal-and-exit",
     "https://zenn.dev/gachigachi/books/performance-tuning-exit-guide",
@@ -1096,6 +1098,7 @@
     "https://zenn.dev/inflab/articles/c45d9174219d8a",
     "https://zenn.dev/innovation/articles/e84f8ccca8e6da",
     "https://zenn.dev/ino_h/articles/2026-06-06-llm-app-aws-spec-driven-guardrails",
+    "https://zenn.dev/iroha1203/articles/ad6a34a64d1264",
     "https://zenn.dev/ishizakahiroshi/articles/20261005-dots-dev-flow",
     "https://zenn.dev/islaree/articles/dfa5a75d42e50e",
     "https://zenn.dev/itaraiguma/articles/ai-agent-tests-kept-growing",
@@ -1190,6 +1193,7 @@
     "https://zenn.dev/karamage/articles/bbc1d1861f2bab",
     "https://zenn.dev/karamage/articles/bf57c47b9e9b9b",
     "https://zenn.dev/karamage/books/50c18e52e7d19e",
+    "https://zenn.dev/karamage/books/bd6fad78f81c42",
     "https://zenn.dev/karamem0/articles/2026_05_09_090000",
     "https://zenn.dev/katoaz/articles/df4bffffc82001",
     "https://zenn.dev/kauche/articles/1f9c1f993164ee",
@@ -1610,6 +1614,7 @@
     "https://zenn.dev/port_inc/articles/009a204b0e6433",
     "https://zenn.dev/port_inc/articles/46a0452ec0840f",
     "https://zenn.dev/psytousan/articles/982ebad925b03d",
+    "https://zenn.dev/qa_kawacchi/articles/b7f5719c3579fc",
     "https://zenn.dev/qn_tech/articles/8b8db0f77805ea",
     "https://zenn.dev/qspprotocol/articles/fa0e6c44ff9c9d",
     "https://zenn.dev/quintetkit/articles/blind-spot-from-refusing-to-check",
@@ -1911,6 +1916,7 @@
     "https://zenn.dev/ushibutatory/articles/4624baa67a9acc",
     "https://zenn.dev/ushikundesu/articles/shiwake-mcp-pitfalls",
     "https://zenn.dev/usudonsdev/articles/article-zenn-dynamic-static-tdd",
+    "https://zenn.dev/valleywag/articles/1bc4770964ac9d",
     "https://zenn.dev/valleywag/articles/79c961dbf5b2bf",
     "https://zenn.dev/vaonvn/articles/0fbeb2f9a2e57d",
     "https://zenn.dev/vaonvn/articles/56d2d637dc6956",
@@ -2006,6 +2012,7 @@
     "https://zenn.dev/yusuke_shiki/articles/npm-pack-node-self-reference",
     "https://zenn.dev/yusuke_shiki/articles/python-datetime-utc-overflow",
     "https://zenn.dev/yusuke_shiki/articles/spec-decision-deleted-and-approved",
+    "https://zenn.dev/yusuke_shiki/articles/unreadable-directory-empty-array",
     "https://zenn.dev/yusuke_shiki/articles/zod4-json-schema-compat",
     "https://zenn.dev/yutaka8484/articles/kobayashi-20261122-acceptance-criteria-genba",
     "https://zenn.dev/yutakacraft/articles/d6b106720c3358",
@@ -2031,7 +2038,7 @@
     "https://zenn.dev/zoetaka38/articles/a5f0c8c3ea4156",
     "https://zenn.dev/zzzzzzz/articles/b6787a4be71109"
   ],
-  "last_checked": "2026-12-18T14:00:17.679039+00:00",
+  "last_checked": "2026-12-18T19:00:21.611324+00:00",
   "version": 2,
   "feeds": {
     "release-playwright": {
@@ -2127,9 +2134,10 @@
         "tag:github.com,2008:Repository/276414382/v1.65.1",
         "tag:github.com,2008:Repository/276414382/v1.65.2",
         "tag:github.com,2008:Repository/276414382/v1.65.3",
-        "tag:github.com,2008:Repository/276414382/v1.66.0"
+        "tag:github.com,2008:Repository/276414382/v1.66.0",
+        "tag:github.com,2008:Repository/276414382/v1.66.1"
       ],
-      "last_checked": "2026-12-11T03:36:58.049600+00:00"
+      "last_checked": "2026-12-18T19:00:25.086876+00:00"
     },
     "arxiv-testing": {
       "sent_guids": [
