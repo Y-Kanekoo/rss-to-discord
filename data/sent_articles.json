@@ -259,6 +259,7 @@
     "https://note.com/ms_tsu_tsu/n/n058d9244446a",
     "https://note.com/ms_tsu_tsu/n/n163c5190c2e6",
     "https://note.com/ms_tsu_tsu/n/n29a93ee4a02b",
+    "https://note.com/ms_tsu_tsu/n/n4b19e6b79037",
     "https://note.com/ms_tsu_tsu/n/n82119bc31523",
     "https://note.com/ms_tsu_tsu/n/nab01e79ed9fa",
     "https://note.com/nkc_ta/n/n052847e09f3d",
@@ -307,6 +308,7 @@
     "https://note.com/ydn_/n/n82a4d3ed2e60",
     "https://note.com/ydn_/n/n8ca179aad751",
     "https://note.com/ydn_/n/na2f7fa3b64e7",
+    "https://note.com/ydn_/n/nae5e42f75f6f",
     "https://note.com/ydn_/n/nd2895cbe3356",
     "https://note.com/ydn_/n/nd375fb4ede4d",
     "https://note.com/ydn_/n/ne00d0ee02339",
@@ -597,6 +599,7 @@
     "https://www.m3tech.blog/entry/2026/04/17/150000",
     "https://www.m3tech.blog/entry/2026/04/20/090035",
     "https://www.m3tech.blog/entry/2026/04/30/110000",
+    "https://www.m3tech.blog/entry/e2e-prototype-development",
     "https://www.m3tech.blog/entry/qa2026",
     "https://yoshitake-1201.hatenablog.com/entry/2026/03/23/070000",
     "https://yoshitake-1201.hatenablog.com/entry/2026/12/01/180000",
@@ -1418,6 +1421,7 @@
     "https://zenn.dev/mitna/books/context-rot-qa-defense",
     "https://zenn.dev/miyakona/articles/buttons-from-posted-panel",
     "https://zenn.dev/miyakona/articles/checkpoint-failure-keeps-pending",
+    "https://zenn.dev/miyakona/articles/cp932-readable-is-not-roundtrippable",
     "https://zenn.dev/miyakona/articles/cross-language-response-key-contract",
     "https://zenn.dev/miyakona/articles/deploy-diff-from-last-success",
     "https://zenn.dev/miyakona/articles/frozen-tests-real-clock",
@@ -1491,6 +1495,7 @@
     "https://zenn.dev/naohiro_qa/articles/ed39b0ee0a48e5",
     "https://zenn.dev/naoki_leanqa/articles/25429590ce514e",
     "https://zenn.dev/naokisatoojiyan/articles/0831d9c3627467",
+    "https://zenn.dev/naruto/articles/2bf8b36fc1f7b0",
     "https://zenn.dev/nascimento_qa/articles/916dd983e10add",
     "https://zenn.dev/nascimento_qa/articles/b68fec0057400e",
     "https://zenn.dev/nawa_10half/articles/solo-dev-testing-and-di",
@@ -1755,6 +1760,7 @@
     "https://zenn.dev/strixai/articles/9dc1d77ba67b4b",
     "https://zenn.dev/student_blog/articles/ai-generated-tests-shipping-fee",
     "https://zenn.dev/student_blog/articles/quint-search-response-order",
+    "https://zenn.dev/studio_jia/articles/8cb7fb7f00980f",
     "https://zenn.dev/studist/articles/qaas_vol31_report",
     "https://zenn.dev/sugitakenji/articles/66e76aec7d9043",
     "https://zenn.dev/sugitakenji/articles/cfcc0b3887726d",
@@ -2023,7 +2029,7 @@
     "https://zenn.dev/zoetaka38/articles/a5f0c8c3ea4156",
     "https://zenn.dev/zzzzzzz/articles/b6787a4be71109"
   ],
-  "last_checked": "2026-12-17T21:19:35.520710+00:00",
+  "last_checked": "2026-12-18T06:44:53.021701+00:00",
   "version": 2,
   "feeds": {
     "release-playwright": {
@@ -2138,6 +2144,7 @@
         "oai:arXiv.org:2512.14475v2",
         "oai:arXiv.org:2601.16755v3",
         "oai:arXiv.org:2601.21253v2",
+        "oai:arXiv.org:2602.02293v2",
         "oai:arXiv.org:2602.13377v2",
         "oai:arXiv.org:2602.21253v5",
         "oai:arXiv.org:2603.05026v4",
@@ -2178,6 +2185,7 @@
         "oai:arXiv.org:2609.21190v3",
         "oai:arXiv.org:2609.24230v2",
         "oai:arXiv.org:2610.00890v2",
+        "oai:arXiv.org:2610.01967v2",
         "oai:arXiv.org:2610.08514v2",
         "oai:arXiv.org:2610.08514v3",
         "oai:arXiv.org:2610.09142v3",
@@ -2261,6 +2269,7 @@
         "oai:arXiv.org:2611.23249v1",
         "oai:arXiv.org:2611.23256v1",
         "oai:arXiv.org:2611.23257v1",
+        "oai:arXiv.org:2611.23257v2",
         "oai:arXiv.org:2611.23266v1",
         "oai:arXiv.org:2611.23267v1",
         "oai:arXiv.org:2611.23273v1",
@@ -2467,9 +2476,19 @@
         "oai:arXiv.org:2612.26703v1",
         "oai:arXiv.org:2612.26721v1",
         "oai:arXiv.org:2612.26821v1",
-        "oai:arXiv.org:2612.27211v1"
+        "oai:arXiv.org:2612.27211v1",
+        "oai:arXiv.org:2612.27290v1",
+        "oai:arXiv.org:2612.27584v1",
+        "oai:arXiv.org:2612.27668v1",
+        "oai:arXiv.org:2612.27693v1",
+        "oai:arXiv.org:2612.27706v1",
+        "oai:arXiv.org:2612.27836v1",
+        "oai:arXiv.org:2612.28153v1",
+        "oai:arXiv.org:2612.28245v1",
+        "oai:arXiv.org:2612.28801v1",
+        "oai:arXiv.org:2612.29253v1"
       ],
-      "last_checked": "2026-12-17T10:05:33.720832+00:00"
+      "last_checked": "2026-12-18T06:45:23.384181+00:00"
     },
     "youtube-jasst": {
       "sent_guids": [
