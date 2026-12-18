@@ -120,6 +120,7 @@
     "https://arxiv.org/abs/2612.19361v1",
     "https://arxiv.org/abs/2612.19864v1",
     "https://arxiv.org/abs/2612.23840v1",
+    "https://arxiv.org/abs/2612.27744v1",
     "https://blog.cybozu.io/entry/2026/04/03/090000",
     "https://blog.cybozu.io/entry/2026/04/03/170000",
     "https://blog.cybozu.io/entry/2026/04/06/090000",
@@ -2018,6 +2019,7 @@
     "https://zenn.dev/zenkigen_tech/articles/2e78ec498b5434",
     "https://zenn.dev/zenkigen_tech/articles/5b408ae9311bb1",
     "https://zenn.dev/zenkigen_tech/articles/6582574fc862fb",
+    "https://zenn.dev/zenkigen_tech/articles/7e3216e228a6ad",
     "https://zenn.dev/zenkigen_tech/articles/c2904044e4fe70",
     "https://zenn.dev/zenn_kado/articles/2ae20695cb1235",
     "https://zenn.dev/zephris/articles/079eb7824c1768",
@@ -2029,7 +2031,7 @@
     "https://zenn.dev/zoetaka38/articles/a5f0c8c3ea4156",
     "https://zenn.dev/zzzzzzz/articles/b6787a4be71109"
   ],
-  "last_checked": "2026-12-18T06:44:53.021701+00:00",
+  "last_checked": "2026-12-18T14:00:17.679039+00:00",
   "version": 2,
   "feeds": {
     "release-playwright": {
@@ -2493,22 +2495,28 @@
     "youtube-jasst": {
       "sent_guids": [
         "yt:video:-a2aR017dWk",
+        "yt:video:0j9MMHEhv6A",
         "yt:video:2o72VT4f0EY",
         "yt:video:3Ksg1Ffv9RM",
         "yt:video:6IZhUQnvZR8",
+        "yt:video:Da1cJa-DhsQ",
         "yt:video:IJBTbrJW4nU",
         "yt:video:JIrTb6ZZKg8",
         "yt:video:Ltj7E1HJmXQ",
         "yt:video:OMbBHVZ5HdM",
         "yt:video:QFrZYGJaQAI",
+        "yt:video:RRLfPSsjsAg",
         "yt:video:gaKMpTSn4is",
+        "yt:video:iCo4tyAEaNg",
         "yt:video:jpIpSyd6ld8",
         "yt:video:lPfhr8mspws",
         "yt:video:lRz-NvdAyhM",
         "yt:video:mZ1dOgpNyzI",
-        "yt:video:y4erji1sJZ8"
+        "yt:video:xlvtb7eTrrM",
+        "yt:video:y4erji1sJZ8",
+        "yt:video:zpXVddCRnIQ"
       ],
-      "last_checked": "2026-11-13T17:52:12.594636+00:00"
+      "last_checked": "2026-12-18T14:00:34.057328+00:00"
     }
   }
 }
