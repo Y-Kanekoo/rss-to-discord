@@ -779,6 +779,7 @@
     "https://zenn.dev/bun913/articles/9c90507338f432",
     "https://zenn.dev/bun913/articles/c5220ea20e551e",
     "https://zenn.dev/bun913/articles/f99ed463539944",
+    "https://zenn.dev/bysho2/articles/6a33b1297ab68b",
     "https://zenn.dev/calvinclaire/articles/86d43743a6a1ef",
     "https://zenn.dev/canly/articles/1c9ea99da2ba6e",
     "https://zenn.dev/canly/articles/cba399cbfb112f",
@@ -1840,6 +1841,7 @@
     "https://zenn.dev/tier_qa/articles/641c3dbe824a5a",
     "https://zenn.dev/tinyum/articles/tdd-changed-unit-tests-old",
     "https://zenn.dev/tk_notes/articles/ai-agent-quality-gate",
+    "https://zenn.dev/tkdoxsoxdg/articles/e33403fdfaf163",
     "https://zenn.dev/tmiyachi/articles/codex-turn-loop-design",
     "https://zenn.dev/toghisumasu/articles/90b2e62cbc2787",
     "https://zenn.dev/toghisumasu/articles/e079e7e057fd4f",
@@ -2038,7 +2040,7 @@
     "https://zenn.dev/zoetaka38/articles/a5f0c8c3ea4156",
     "https://zenn.dev/zzzzzzz/articles/b6787a4be71109"
   ],
-  "last_checked": "2026-12-18T19:00:21.611324+00:00",
+  "last_checked": "2026-12-18T22:52:43.301475+00:00",
   "version": 2,
   "feeds": {
     "release-playwright": {
