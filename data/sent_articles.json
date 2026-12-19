@@ -421,6 +421,7 @@
     "https://qiita.com/savor-speedup-dotage/items/5c33c2be5f6df6a9d3f2",
     "https://qiita.com/savor-speedup-dotage/items/cf626424b0151ab32710",
     "https://qiita.com/skataoka/items/2a4bdd30486255fcf083",
+    "https://qiita.com/spumoni/items/01bb6a6622778d243dfc",
     "https://qiita.com/startdevin/items/ffd210336781f1e40f11",
     "https://qiita.com/suwa_nobu/items/9cf8152a99b1d178a4fd",
     "https://qiita.com/syun136_616/items/b8e94720d9259864b022",
@@ -1058,6 +1059,7 @@
     "https://zenn.dev/higutest/articles/5715dc49c17ddb",
     "https://zenn.dev/hina_dev/articles/maestro-mobile-e2e-testing-intro",
     "https://zenn.dev/hint_editroom/articles/1899c47457c30c",
+    "https://zenn.dev/hiro_appdev/articles/87618169ee4e29",
     "https://zenn.dev/hiro_cactus/articles/1ef34c60024259",
     "https://zenn.dev/hirodeath/articles/expo-multi-device-push-rollout",
     "https://zenn.dev/hironobuarakawa/articles/36bf7aa818dfc0",
@@ -1434,6 +1436,7 @@
     "https://zenn.dev/miyakona/articles/git-tests-inherit-user-config",
     "https://zenn.dev/miyakona/articles/interleaving-test-must-interleave",
     "https://zenn.dev/miyakona/articles/isdigit-int-decimal-attribute-gate",
+    "https://zenn.dev/miyakona/articles/pipefail-grep-q-sigpipe",
     "https://zenn.dev/miyakona/articles/static-migration-live-html-parity",
     "https://zenn.dev/miyakona/articles/stream-json-ledger-equivalence",
     "https://zenn.dev/miyan/articles/ai-driven-dev-testing-tdd",
@@ -1766,6 +1769,7 @@
     "https://zenn.dev/stockdev_sho/articles/d9e1a3c9c78737",
     "https://zenn.dev/strixai/articles/9dc1d77ba67b4b",
     "https://zenn.dev/student_blog/articles/ai-generated-tests-shipping-fee",
+    "https://zenn.dev/student_blog/articles/codex-review-meeting-room-overlap",
     "https://zenn.dev/student_blog/articles/quint-search-response-order",
     "https://zenn.dev/studio_jia/articles/8cb7fb7f00980f",
     "https://zenn.dev/studist/articles/qaas_vol31_report",
@@ -2040,7 +2044,7 @@
     "https://zenn.dev/zoetaka38/articles/a5f0c8c3ea4156",
     "https://zenn.dev/zzzzzzz/articles/b6787a4be71109"
   ],
-  "last_checked": "2026-12-18T22:52:43.301475+00:00",
+  "last_checked": "2026-12-19T02:18:42.751926+00:00",
   "version": 2,
   "feeds": {
     "release-playwright": {
