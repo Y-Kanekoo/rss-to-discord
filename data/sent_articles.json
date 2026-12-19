@@ -846,6 +846,7 @@
     "https://zenn.dev/corone/articles/codex-multiagent-astra-cost",
     "https://zenn.dev/cotty/articles/f45fb67502b5c0",
     "https://zenn.dev/counterworks/articles/d19cfdaa2cc60b",
+    "https://zenn.dev/counterworks/articles/e59e09b8169307",
     "https://zenn.dev/counterworks/articles/quality-in-the-age-of-free-implementation",
     "https://zenn.dev/crebo_tech/articles/004-circa-input-architecture",
     "https://zenn.dev/ctenopoma/articles/opt-prod-1-1-map",
@@ -2048,7 +2049,7 @@
     "https://zenn.dev/zoetaka38/articles/a5f0c8c3ea4156",
     "https://zenn.dev/zzzzzzz/articles/b6787a4be71109"
   ],
-  "last_checked": "2026-12-19T08:04:41.002007+00:00",
+  "last_checked": "2026-12-19T14:19:09.488738+00:00",
   "version": 2,
   "feeds": {
     "release-playwright": {
