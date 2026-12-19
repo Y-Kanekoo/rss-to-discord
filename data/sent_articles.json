@@ -297,6 +297,7 @@
     "https://note.com/ydn_/n/n0abfa948a084",
     "https://note.com/ydn_/n/n0efa7d450ac5",
     "https://note.com/ydn_/n/n212fc574b48e",
+    "https://note.com/ydn_/n/n309ed742ed62",
     "https://note.com/ydn_/n/n44dec1931c21",
     "https://note.com/ydn_/n/n48f4ab2b9ae9",
     "https://note.com/ydn_/n/n4cfb10a5f3b2",
@@ -909,6 +910,7 @@
     "https://zenn.dev/ekusibhrm/books/laravel-claude-code-guide",
     "https://zenn.dev/elletech/articles/bbadfc622f2cd2",
     "https://zenn.dev/elyza/articles/954e7c76e68340",
+    "https://zenn.dev/engineersupport/articles/cd9bf52fb5a8c1",
     "https://zenn.dev/equalmuse/articles/echo-nano-ui-image-unify",
     "https://zenn.dev/ereignis121/articles/400809e7ef3d5f",
     "https://zenn.dev/erenoa6622/articles/chi-routepattern-unresolved-in-middleware",
@@ -916,6 +918,7 @@
     "https://zenn.dev/erenoa6622/articles/self-consistent-check-stays-green",
     "https://zenn.dev/estie/articles/45f10970472d52",
     "https://zenn.dev/estie/articles/882e14dcad0d46",
+    "https://zenn.dev/evidpack/articles/50bfe459585fe0",
     "https://zenn.dev/exapolicy/articles/08ea0fdc7ea660",
     "https://zenn.dev/exapolicy/articles/9c56bb7207f0cc",
     "https://zenn.dev/exapolicy/articles/cacad1c4f15e61",
@@ -1928,6 +1931,7 @@
     "https://zenn.dev/vaonvn/articles/56d2d637dc6956",
     "https://zenn.dev/vaonvn/articles/98ea7278df2c68",
     "https://zenn.dev/vaonvn/articles/d839a1ad1273e9",
+    "https://zenn.dev/ventora/books/ventora-trace-spec-impl-test",
     "https://zenn.dev/veripsa/articles/api-contract-repair-review",
     "https://zenn.dev/viralana/articles/viralana-auto-post-test-jaao",
     "https://zenn.dev/vivion/articles/4451ea6a17b6b0",
@@ -2044,7 +2048,7 @@
     "https://zenn.dev/zoetaka38/articles/a5f0c8c3ea4156",
     "https://zenn.dev/zzzzzzz/articles/b6787a4be71109"
   ],
-  "last_checked": "2026-12-19T02:18:42.751926+00:00",
+  "last_checked": "2026-12-19T08:04:41.002007+00:00",
   "version": 2,
   "feeds": {
     "release-playwright": {
@@ -2511,6 +2515,7 @@
         "yt:video:-a2aR017dWk",
         "yt:video:0j9MMHEhv6A",
         "yt:video:2o72VT4f0EY",
+        "yt:video:2qmU1V5SZ6s",
         "yt:video:3Ksg1Ffv9RM",
         "yt:video:6IZhUQnvZR8",
         "yt:video:Da1cJa-DhsQ",
@@ -2526,11 +2531,13 @@
         "yt:video:lPfhr8mspws",
         "yt:video:lRz-NvdAyhM",
         "yt:video:mZ1dOgpNyzI",
+        "yt:video:wmlEoixYBFw",
+        "yt:video:x3Hmrh8YAjY",
         "yt:video:xlvtb7eTrrM",
         "yt:video:y4erji1sJZ8",
         "yt:video:zpXVddCRnIQ"
       ],
-      "last_checked": "2026-12-18T14:00:34.057328+00:00"
+      "last_checked": "2026-12-19T08:04:49.180714+00:00"
     }
   }
 }
