@@ -576,6 +576,7 @@
     "https://tech.smarthr.jp/entry/2026/12/03/100000_1",
     "https://tech.smarthr.jp/entry/2026/12/03/100100",
     "https://tech.smarthr.jp/entry/2026/12/18/180826",
+    "https://tech.smarthr.jp/entry/2026/12/21/145554",
     "https://tech.smarthr.jp/entry/qa_summit",
     "https://tech.yappli.io/entry/apitestautomation",
     "https://tech.yappli.io/entry/create-e2e-test-with-claude-code",
@@ -661,6 +662,7 @@
     "https://zenn.dev/agent_dev_field/articles/7eab583cfbca9d",
     "https://zenn.dev/agent_dev_field/articles/8e6bbccad512ae",
     "https://zenn.dev/agent_dev_field/articles/9186cefb61a7e0",
+    "https://zenn.dev/agentfoundry/articles/79af2de0effc60",
     "https://zenn.dev/agentmemories/articles/agent-task-lease",
     "https://zenn.dev/agentmemories/articles/approval-payload-hash-binding",
     "https://zenn.dev/agentmemories/articles/automatic-recovery-dispatcher",
@@ -824,6 +826,7 @@
     "https://zenn.dev/chiwapome/articles/fire-drill-safety-nets",
     "https://zenn.dev/chiwapome/articles/green-tests-that-assert-nothing",
     "https://zenn.dev/chorkaichan/articles/202612-chorallib-quint",
+    "https://zenn.dev/chot/articles/trying-tanstack-oracles-in-frontend-development",
     "https://zenn.dev/churadata/articles/c5fe2be07fa703",
     "https://zenn.dev/cicisee/articles/92c34c7d65f865",
     "https://zenn.dev/ciel_lab/articles/81bde10474dd93",
@@ -1118,6 +1121,7 @@
     "https://zenn.dev/horicchy/articles/6f92a18454b085",
     "https://zenn.dev/hosazaemoooon/articles/4fe6189e1ab869",
     "https://zenn.dev/hoshiorange/articles/10-pytest-test-isolation-clobbered-data",
+    "https://zenn.dev/hrmstrsmgs/articles/82cca834d2537a",
     "https://zenn.dev/hs1350/articles/8ae29bc4e4fe06",
     "https://zenn.dev/hukusuke/articles/8ad9b1a07c64a9",
     "https://zenn.dev/hwaun_dev_open/articles/preview-upside-down-verification",
@@ -1874,6 +1878,7 @@
     "https://zenn.dev/techquant/articles/extractor-precondition-independent-verifier",
     "https://zenn.dev/techstudiolab/articles/review-ai-generated-code-business-assumptions",
     "https://zenn.dev/techu_jp/articles/6e5cfd25c94cb6",
+    "https://zenn.dev/techu_jp/articles/84edf699ee3b3a",
     "https://zenn.dev/test123/articles/68b4c09066cae9",
     "https://zenn.dev/testsntips/articles/2a00737da2fc1b",
     "https://zenn.dev/testsntips/articles/4b7e0515b94129",
@@ -2092,7 +2097,7 @@
     "https://zenn.dev/zoetaka38/articles/a5f0c8c3ea4156",
     "https://zenn.dev/zzzzzzz/articles/b6787a4be71109"
   ],
-  "last_checked": "2026-12-21T09:09:26.216418+00:00",
+  "last_checked": "2026-12-21T19:11:29.749972+00:00",
   "version": 2,
   "feeds": {
     "release-playwright": {
