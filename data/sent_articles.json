@@ -143,6 +143,7 @@
     "https://blog.cybozu.io/entry/2026/07/27/170000",
     "https://blog.cybozu.io/entry/2026/08/03/113000",
     "https://blog.dashi-no-ajiwai.net/entry/2026/08/08/122229",
+    "https://developers.freee.co.jp/entry/2026/12/21/090000",
     "https://developers.freee.co.jp/entry/freee-qa-advent-calendar2026-day10",
     "https://developers.freee.co.jp/entry/freee-qa-advent-calendar2026-day11",
     "https://developers.freee.co.jp/entry/freee-qa-advent-calendar2026-day12",
@@ -151,6 +152,7 @@
     "https://developers.freee.co.jp/entry/freee-qa-advent-calendar2026-day3",
     "https://developers.freee.co.jp/entry/freee-qa-advent-calendar2026-day5",
     "https://developers.freee.co.jp/entry/freee-qa-advent-calendar2026-day7",
+    "https://developers.freee.co.jp/entry/freee-qa-advent-calendar2026-day_21",
     "https://developers.freee.co.jp/entry/freee-qa-adventcalendar-2026-day13",
     "https://developers.freee.co.jp/entry/freee-qa-adventcalendar-2026-day17",
     "https://developers.freee.co.jp/entry/one-click-e2e-failure-tracking-from-slack",
@@ -394,6 +396,7 @@
     "https://qiita.com/after6labo/items/443169879878bc696404",
     "https://qiita.com/aipapalog/items/25c03a629f807d35f5ca",
     "https://qiita.com/akihidem/items/6e7d55c8d59b3e5526e8",
+    "https://qiita.com/cuongceopro/items/bdd8a1a576cc8a2e86b8",
     "https://qiita.com/daikou223/items/664f60ab8232b51a2d26",
     "https://qiita.com/daikou223/items/bb50627a899ef1dc2da8",
     "https://qiita.com/dsol_yoshimura/items/5ecb0829bee4aa040ee0",
@@ -411,6 +414,7 @@
     "https://qiita.com/km_1018/items/eb6093e65b3d505997e4",
     "https://qiita.com/locolisu/items/4c0cb461776f129581bb",
     "https://qiita.com/locolisu/items/5092bf9c35ee418950ad",
+    "https://qiita.com/m-nakai/items/bf4c92001ec19c31e21c",
     "https://qiita.com/m-sugio/items/46930f95b44e4e3134c1",
     "https://qiita.com/manabi_biyori/items/8b96994de4ddf9d9a894",
     "https://qiita.com/matchyarn/items/d50962b48d2ccb9dd71c",
@@ -2077,7 +2081,7 @@
     "https://zenn.dev/zoetaka38/articles/a5f0c8c3ea4156",
     "https://zenn.dev/zzzzzzz/articles/b6787a4be71109"
   ],
-  "last_checked": "2026-12-20T18:35:30.823492+00:00",
+  "last_checked": "2026-12-21T02:18:51.045227+00:00",
   "version": 2,
   "feeds": {
     "release-playwright": {
@@ -2551,6 +2555,7 @@
         "yt:video:IJBTbrJW4nU",
         "yt:video:JIrTb6ZZKg8",
         "yt:video:Ltj7E1HJmXQ",
+        "yt:video:MfMQpU5iC2M",
         "yt:video:OMbBHVZ5HdM",
         "yt:video:QFrZYGJaQAI",
         "yt:video:RRLfPSsjsAg",
@@ -2560,13 +2565,14 @@
         "yt:video:lPfhr8mspws",
         "yt:video:lRz-NvdAyhM",
         "yt:video:mZ1dOgpNyzI",
+        "yt:video:pMvfOiSH6sg",
         "yt:video:wmlEoixYBFw",
         "yt:video:x3Hmrh8YAjY",
         "yt:video:xlvtb7eTrrM",
         "yt:video:y4erji1sJZ8",
         "yt:video:zpXVddCRnIQ"
       ],
-      "last_checked": "2026-12-19T08:04:49.180714+00:00"
+      "last_checked": "2026-12-21T02:18:55.998408+00:00"
     }
   }
 }
