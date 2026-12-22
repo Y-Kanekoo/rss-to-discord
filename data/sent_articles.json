@@ -247,6 +247,7 @@
     "https://note.com/ico_qa/n/n17216a1120db",
     "https://note.com/ico_qa/n/n3099d8a60c06",
     "https://note.com/ico_qa/n/n4f29eba019bb",
+    "https://note.com/ico_qa/n/n72bb264f2d04",
     "https://note.com/ico_qa/n/n7ffe6f9f33f2",
     "https://note.com/ico_qa/n/ndc9f91ca016d",
     "https://note.com/ico_qa/n/nfd984f7fce1a",
@@ -554,6 +555,7 @@
     "https://tech-blog.tabelog.com/entry/advent-calendar-20261207",
     "https://tech-blog.tabelog.com/entry/advent-calendar-20261210",
     "https://tech-blog.tabelog.com/entry/advent-calendar-20261220",
+    "https://tech-blog.tabelog.com/entry/advent-calendar-20261223",
     "https://tech-blog.tabelog.com/entry/ai-e2e-test-autonomous-generation",
     "https://tech-blog.tabelog.com/entry/connecting-qa-data-for-ai-driven-test-repair",
     "https://tech-blog.tabelog.com/entry/sqip-2026-tabelog-qa",
@@ -868,6 +870,7 @@
     "https://zenn.dev/codecraft/articles/signal-vs-execution-spread",
     "https://zenn.dev/codecraft/articles/trailing-take-profit-4h-bar-fake-200x",
     "https://zenn.dev/codecraft/articles/weekly-momentum-universe-lookahead",
+    "https://zenn.dev/codelab_website/articles/af2a2f61fe9733",
     "https://zenn.dev/coffee_break/books/bi-dashboard-test-design",
     "https://zenn.dev/cognitiveosmdl/articles/0c90c60418d3ab",
     "https://zenn.dev/cognitiveosmdl/articles/17a2c9db83a5d2",
@@ -1584,6 +1587,7 @@
     "https://zenn.dev/nightonly/articles/f76badce22807a",
     "https://zenn.dev/niiin/articles/f9c0b8b4d14936",
     "https://zenn.dev/nijima/articles/e85b8f98bcbf0e",
+    "https://zenn.dev/nishi0001/articles/decimal-from-float-4030",
     "https://zenn.dev/nislab/articles/54545ded59d726",
     "https://zenn.dev/noah11/articles/cec5a2c07f5f60",
     "https://zenn.dev/noah11/articles/d7248386582cc5",
@@ -2118,7 +2122,7 @@
     "https://zenn.dev/zoetaka38/articles/a5f0c8c3ea4156",
     "https://zenn.dev/zzzzzzz/articles/b6787a4be71109"
   ],
-  "last_checked": "2026-12-22T16:57:23.726472+00:00",
+  "last_checked": "2026-12-22T22:09:13.728600+00:00",
   "version": 2,
   "feeds": {
     "release-playwright": {
