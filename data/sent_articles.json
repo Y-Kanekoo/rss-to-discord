@@ -315,6 +315,7 @@
     "https://note.com/ydn_/n/n9cab7672b60f",
     "https://note.com/ydn_/n/na2f7fa3b64e7",
     "https://note.com/ydn_/n/nae5e42f75f6f",
+    "https://note.com/ydn_/n/nc3d46307d67b",
     "https://note.com/ydn_/n/nd2895cbe3356",
     "https://note.com/ydn_/n/nd375fb4ede4d",
     "https://note.com/ydn_/n/ne00d0ee02339",
@@ -2097,7 +2098,7 @@
     "https://zenn.dev/zoetaka38/articles/a5f0c8c3ea4156",
     "https://zenn.dev/zzzzzzz/articles/b6787a4be71109"
   ],
-  "last_checked": "2026-12-21T19:11:29.749972+00:00",
+  "last_checked": "2026-12-22T01:35:30.472994+00:00",
   "version": 2,
   "feeds": {
     "release-playwright": {
@@ -2137,6 +2138,7 @@
         "tag:github.com,2008:Repository/31629751/@cypress/webpack-dev-server-v6.2.3",
         "tag:github.com,2008:Repository/31629751/@cypress/webpack-dev-server-v6.2.4",
         "tag:github.com,2008:Repository/31629751/@cypress/webpack-dev-server-v6.2.5",
+        "tag:github.com,2008:Repository/31629751/@cypress/webpack-dev-server-v6.3.0",
         "tag:github.com,2008:Repository/31629751/v15.21.2",
         "tag:github.com,2008:Repository/31629751/v16.1.1",
         "tag:github.com,2008:Repository/31629751/v16.2.0",
@@ -2147,7 +2149,7 @@
         "tag:github.com,2008:Repository/31629751/v16.5.1",
         "tag:github.com,2008:Repository/31629751/v16.6.0"
       ],
-      "last_checked": "2026-12-16T01:22:43.332560+00:00"
+      "last_checked": "2026-12-22T01:35:31.472226+00:00"
     },
     "release-pytest": {
       "sent_guids": [
