@@ -427,6 +427,7 @@
     "https://qiita.com/matchyarn/items/d50962b48d2ccb9dd71c",
     "https://qiita.com/metalaomishi/items/993a0c5ae1d597de4799",
     "https://qiita.com/msalvador/items/c1347a802d4f7681a83a",
+    "https://qiita.com/nebourocket/items/c14cdd5e026ca2eb31fd",
     "https://qiita.com/otk_m_1649/items/01eaaf578e963dd60c9e",
     "https://qiita.com/otk_m_1649/items/abc702b67e6c3059b365",
     "https://qiita.com/otk_m_1649/items/cd494192b43c676e5a7b",
@@ -1827,6 +1828,7 @@
     "https://zenn.dev/smartcamp/articles/872bc1fee1eca8",
     "https://zenn.dev/smartcamp/articles/fa049e31b5c6fa",
     "https://zenn.dev/socialplus/articles/613776932acc95",
+    "https://zenn.dev/socialplus/articles/a06277d632f76d",
     "https://zenn.dev/softbank/articles/6f98cf7c4ebfd3",
     "https://zenn.dev/sompojapan_dx/articles/19cfea1f5e6652",
     "https://zenn.dev/sompojapan_dx/articles/7a2de003e25e5f",
@@ -1850,6 +1852,8 @@
     "https://zenn.dev/student_blog/articles/quint-search-response-order",
     "https://zenn.dev/studio_jia/articles/8cb7fb7f00980f",
     "https://zenn.dev/studist/articles/qaas_vol31_report",
+    "https://zenn.dev/suda_worklab/articles/7384243e5623f7",
+    "https://zenn.dev/suda_worklab/articles/c82e2132b463d0",
     "https://zenn.dev/sugitakenji/articles/66e76aec7d9043",
     "https://zenn.dev/sugitakenji/articles/cfcc0b3887726d",
     "https://zenn.dev/sumasate_tec/articles/72f680c25c141a",
@@ -2104,6 +2108,7 @@
     "https://zenn.dev/yusuke_shiki/articles/impact-report-evidence-boundary",
     "https://zenn.dev/yusuke_shiki/articles/json-number-before-decimal",
     "https://zenn.dev/yusuke_shiki/articles/json-order-input-digest",
+    "https://zenn.dev/yusuke_shiki/articles/node-26-json-stringify-depth-test",
     "https://zenn.dev/yusuke_shiki/articles/npm-pack-node-self-reference",
     "https://zenn.dev/yusuke_shiki/articles/python-datetime-utc-overflow",
     "https://zenn.dev/yusuke_shiki/articles/spec-decision-deleted-and-approved",
@@ -2134,7 +2139,7 @@
     "https://zenn.dev/zoetaka38/articles/a5f0c8c3ea4156",
     "https://zenn.dev/zzzzzzz/articles/b6787a4be71109"
   ],
-  "last_checked": "2026-12-23T10:25:22.887185+00:00",
+  "last_checked": "2026-12-23T17:57:14.575371+00:00",
   "version": 2,
   "feeds": {
     "release-playwright": {
