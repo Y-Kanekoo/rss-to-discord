@@ -284,6 +284,7 @@
     "https://note.com/ptw_note/n/n4c7e7f27aaac",
     "https://note.com/ptw_note/n/n5bba06d03b14",
     "https://note.com/ptw_note/n/n60289aba6807",
+    "https://note.com/ptw_note/n/na0224232f8a2",
     "https://note.com/ptw_note/n/na2a217e89cce",
     "https://note.com/ptw_note/n/naed0f7d15a97",
     "https://note.com/ptw_note/n/nd77d111b3d1c",
@@ -425,6 +426,7 @@
     "https://qiita.com/m-nakai/items/bf4c92001ec19c31e21c",
     "https://qiita.com/m-sugio/items/46930f95b44e4e3134c1",
     "https://qiita.com/manabi_biyori/items/8b96994de4ddf9d9a894",
+    "https://qiita.com/masaya8028/items/e004df69720f5d08f148",
     "https://qiita.com/matchyarn/items/d50962b48d2ccb9dd71c",
     "https://qiita.com/metalaomishi/items/993a0c5ae1d597de4799",
     "https://qiita.com/msalvador/items/c1347a802d4f7681a83a",
@@ -2153,7 +2155,7 @@
     "https://zenn.dev/zoetaka38/articles/a5f0c8c3ea4156",
     "https://zenn.dev/zzzzzzz/articles/b6787a4be71109"
   ],
-  "last_checked": "2026-12-24T03:26:53.160071+00:00",
+  "last_checked": "2026-12-24T11:41:00.100066+00:00",
   "version": 2,
   "feeds": {
     "release-playwright": {
@@ -2285,6 +2287,7 @@
         "oai:arXiv.org:2605.04320v3",
         "oai:arXiv.org:2605.14634v4",
         "oai:arXiv.org:2605.15226v2",
+        "oai:arXiv.org:2605.16299v3",
         "oai:arXiv.org:2605.21347v5",
         "oai:arXiv.org:2606.06747v3",
         "oai:arXiv.org:2606.08590v2",
@@ -2313,6 +2316,7 @@
         "oai:arXiv.org:2608.11744v2",
         "oai:arXiv.org:2608.13077v2",
         "oai:arXiv.org:2608.13077v3",
+        "oai:arXiv.org:2608.25880v2",
         "oai:arXiv.org:2608.27086v3",
         "oai:arXiv.org:2609.04218v4",
         "oai:arXiv.org:2609.10969v2",
@@ -2405,6 +2409,7 @@
         "oai:arXiv.org:2611.22453v1",
         "oai:arXiv.org:2611.22613v1",
         "oai:arXiv.org:2611.22888v1",
+        "oai:arXiv.org:2611.22888v2",
         "oai:arXiv.org:2611.22905v1",
         "oai:arXiv.org:2611.23091v1",
         "oai:arXiv.org:2611.23249v1",
@@ -2676,9 +2681,14 @@
         "oai:arXiv.org:2612.36177v1",
         "oai:arXiv.org:2612.37100v1",
         "oai:arXiv.org:2612.37218v1",
-        "oai:arXiv.org:2612.37731v1"
+        "oai:arXiv.org:2612.37731v1",
+        "oai:arXiv.org:2612.37731v2",
+        "oai:arXiv.org:2612.37932v1",
+        "oai:arXiv.org:2612.38770v1",
+        "oai:arXiv.org:2612.38777v1",
+        "oai:arXiv.org:2612.39703v1"
       ],
-      "last_checked": "2026-12-23T10:25:55.524233+00:00"
+      "last_checked": "2026-12-24T11:41:19.854651+00:00"
     },
     "youtube-jasst": {
       "sent_guids": [
