@@ -710,6 +710,7 @@
     "https://zenn.dev/ai_shihan/articles/02b86c4662ac4c",
     "https://zenn.dev/ai_shihan/articles/332d79d1739497",
     "https://zenn.dev/ai_shihan/articles/6a6b61819a86ba",
+    "https://zenn.dev/ai_shihan/articles/6a868e11b97484",
     "https://zenn.dev/aiai_tool/articles/47fdbd0efae3d4",
     "https://zenn.dev/aianime/articles/f052bc3e1bb600",
     "https://zenn.dev/aiforall/articles/070cc6f0451f1e",
@@ -789,8 +790,10 @@
     "https://zenn.dev/babyjob/articles/e2e-test-email-automation",
     "https://zenn.dev/balista/articles/17-article-quality",
     "https://zenn.dev/banapan/articles/15b514076b287d",
+    "https://zenn.dev/barus_qa/articles/8a10b397cb1789",
     "https://zenn.dev/beeeegle/articles/3d52461f7ea187",
     "https://zenn.dev/beeeegle/articles/e8b82f2fcac497",
+    "https://zenn.dev/beerchart/articles/0fe74c6ec06ac3",
     "https://zenn.dev/believe/articles/playwright-only-failures-20261112-d91c",
     "https://zenn.dev/belka_dolphin/articles/ae2126c1720663",
     "https://zenn.dev/belka_dolphin/articles/c885376e01b59d",
@@ -832,6 +835,7 @@
     "https://zenn.dev/bswebdev/articles/where-the-check-was-01-retry-interceptor",
     "https://zenn.dev/bugitdev/articles/dbfa1909be1dec",
     "https://zenn.dev/buko106/articles/why-ai-tests-feel-bloodless",
+    "https://zenn.dev/bun913/articles/8445f7db219f2f",
     "https://zenn.dev/bun913/articles/9c90507338f432",
     "https://zenn.dev/bun913/articles/c5220ea20e551e",
     "https://zenn.dev/bun913/articles/d8eeaaa5042186",
@@ -2187,7 +2191,7 @@
     "https://zenn.dev/zoetaka38/articles/a5f0c8c3ea4156",
     "https://zenn.dev/zzzzzzz/articles/b6787a4be71109"
   ],
-  "last_checked": "2026-12-26T07:23:02.800125+00:00",
+  "last_checked": "2026-12-26T18:57:00.413545+00:00",
   "version": 2,
   "feeds": {
     "release-playwright": {
