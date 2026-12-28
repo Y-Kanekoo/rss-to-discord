@@ -535,6 +535,7 @@
     "https://speakerdeck.com/mineo_matsuya/jidouka-no-saki-tesuto-jiritsuka-ni-muke-te-pptx",
     "https://speakerdeck.com/mineo_matsuya/rethinking-the-fundamentals-of-testing-in-the-ai-era",
     "https://speakerdeck.com/mineo_matsuya/vlm-test-execution-agent-for-running-manual-test-cases-as-is",
+    "https://speakerdeck.com/nihonbuson/property-based-testing",
     "https://speakerdeck.com/nihonbuson/quality-assurance-big-picture-vol2",
     "https://speakerdeck.com/nihonbuson/scaling-qa-organization",
     "https://speakerdeck.com/nihonbuson/shadow-testing",
@@ -628,6 +629,7 @@
     "https://testradio.fm/?p=1822",
     "https://testradio.fm/?p=1826",
     "https://testradio.fm/?p=1831",
+    "https://testradio.fm/?p=1837",
     "https://tonono.hatenablog.com/entry/2026/06/23/083000",
     "https://tonono.hatenablog.com/entry/2026/10/26/080000",
     "https://tonono.hatenablog.com/entry/20261206_testAC",
@@ -877,6 +879,7 @@
     "https://zenn.dev/cliffy/articles/a3f55476dba1a1",
     "https://zenn.dev/clopy/articles/deno29-test-each-snapshot",
     "https://zenn.dev/clopy/articles/node26-context-log-test-log-attribution",
+    "https://zenn.dev/closenexa/articles/ea56b9ae5cfb98",
     "https://zenn.dev/codecraft/articles/4aadb17755453b",
     "https://zenn.dev/codecraft/articles/backtest-exit-price-granularity-mismatch",
     "https://zenn.dev/codecraft/articles/backtest-unbuyable-symbols-spread-guard-gap",
@@ -1648,6 +1651,7 @@
     "https://zenn.dev/niiin/articles/f9c0b8b4d14936",
     "https://zenn.dev/nijima/articles/e85b8f98bcbf0e",
     "https://zenn.dev/nishi0001/articles/decimal-from-float-4030",
+    "https://zenn.dev/nishi0001/articles/github-actions-count-failures-with-reruns",
     "https://zenn.dev/nislab/articles/54545ded59d726",
     "https://zenn.dev/noah11/articles/cec5a2c07f5f60",
     "https://zenn.dev/noah11/articles/d7248386582cc5",
@@ -2186,6 +2190,7 @@
     "https://zenn.dev/yutakacraft/articles/d6b106720c3358",
     "https://zenn.dev/yutwo_tech/articles/anipal-testing-strategy",
     "https://zenn.dev/yutwo_tech/articles/floci-vs-aws-emulator-dynamodb",
+    "https://zenn.dev/yuusuke9228/articles/2e3f902d284580",
     "https://zenn.dev/yx_xy/articles/5102413f722901",
     "https://zenn.dev/yx_xy/articles/ff3eafc84e5974",
     "https://zenn.dev/yymm/articles/20260915-agent-ops",
@@ -2207,7 +2212,7 @@
     "https://zenn.dev/zoetaka38/articles/a5f0c8c3ea4156",
     "https://zenn.dev/zzzzzzz/articles/b6787a4be71109"
   ],
-  "last_checked": "2026-12-27T17:26:14.546542+00:00",
+  "last_checked": "2026-12-28T02:55:31.934757+00:00",
   "version": 2,
   "feeds": {
     "release-playwright": {
