@@ -198,6 +198,7 @@
     "https://nihonbuson.hatenadiary.jp/entry/QA-activities-in-response-to-generated-code",
     "https://nihonbuson.hatenadiary.jp/entry/domain_testing",
     "https://nihonbuson.hatenadiary.jp/entry/first_book",
+    "https://nihonbuson.hatenadiary.jp/entry/retrospective-2026",
     "https://note.com/156musik_test/n/n3c5bd8e0cfff",
     "https://note.com/2106yoshikawa/n/n1aef86654b54",
     "https://note.com/2106yoshikawa/n/n25ea8fe4f194",
@@ -2222,7 +2223,7 @@
     "https://zenn.dev/zoetaka38/articles/a5f0c8c3ea4156",
     "https://zenn.dev/zzzzzzz/articles/b6787a4be71109"
   ],
-  "last_checked": "2026-12-28T22:41:29.497728+00:00",
+  "last_checked": "2026-12-29T04:42:00.020224+00:00",
   "version": 2,
   "feeds": {
     "release-playwright": {
