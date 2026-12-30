@@ -1427,6 +1427,7 @@
     "https://zenn.dev/kurashinotools/articles/fe7666d6210fb8",
     "https://zenn.dev/kurigaki/articles/e3aba0881b85ad",
     "https://zenn.dev/kuro_urakata/articles/11f24b5a91065b",
+    "https://zenn.dev/kuro_urakata/articles/8bf3a92280db41",
     "https://zenn.dev/kuroikotech/articles/pwnbridge-release-tests-toml",
     "https://zenn.dev/kuromame_kunn/articles/4311c6161286ae",
     "https://zenn.dev/kuroniku_qa/articles/4dddf2cadd8e9e",
@@ -1609,6 +1610,7 @@
     "https://zenn.dev/mov_ish/articles/structured-playwright-e2e",
     "https://zenn.dev/mov_ish/articles/structured-playwright-false-positive",
     "https://zenn.dev/mov_ish/articles/structured-playwright-locator",
+    "https://zenn.dev/muit_techblog/articles/82dab5bd68875c",
     "https://zenn.dev/mumihatsu/articles/0f8e7dd20f1352",
     "https://zenn.dev/mumihatsu/articles/30c48d47a5154d",
     "https://zenn.dev/mumihatsu/articles/3169450401c3ca",
@@ -1714,6 +1716,7 @@
     "https://zenn.dev/okamyuji/articles/rails-invariants-evilution-crap",
     "https://zenn.dev/okamyuji/books/ai-agent-harness-guardrails-quality-gates",
     "https://zenn.dev/okamyuji/books/rails-ai-review-invariants",
+    "https://zenn.dev/okayuuuuu/articles/pstack-safety-review",
     "https://zenn.dev/okinawasoftware/articles/774b23dd5146ee",
     "https://zenn.dev/okinawasoftware/articles/82606f3abe1027",
     "https://zenn.dev/okotokoto/articles/7ff83548142243",
@@ -1934,6 +1937,7 @@
     "https://zenn.dev/stockdev_sho/articles/d9e1a3c9c78737",
     "https://zenn.dev/strixai/articles/9dc1d77ba67b4b",
     "https://zenn.dev/student_blog/articles/ai-generated-tests-shipping-fee",
+    "https://zenn.dev/student_blog/articles/ai-test-ticket-counts",
     "https://zenn.dev/student_blog/articles/codex-review-meeting-room-overlap",
     "https://zenn.dev/student_blog/articles/quint-search-response-order",
     "https://zenn.dev/studio_jia/articles/8cb7fb7f00980f",
@@ -2240,7 +2244,7 @@
     "https://zenn.dev/zoetaka38/articles/a5f0c8c3ea4156",
     "https://zenn.dev/zzzzzzz/articles/b6787a4be71109"
   ],
-  "last_checked": "2026-12-29T21:19:16.253437+00:00",
+  "last_checked": "2026-12-30T09:31:59.813961+00:00",
   "version": 2,
   "feeds": {
     "release-playwright": {
@@ -2395,6 +2399,7 @@
         "oai:arXiv.org:2607.17686v2",
         "oai:arXiv.org:2607.25695v2",
         "oai:arXiv.org:2607.25987v3",
+        "oai:arXiv.org:2607.27294v2",
         "oai:arXiv.org:2607.28591v3",
         "oai:arXiv.org:2607.28591v4",
         "oai:arXiv.org:2607.29422v2",
@@ -2700,6 +2705,7 @@
         "oai:arXiv.org:2612.23632v1",
         "oai:arXiv.org:2612.23805v1",
         "oai:arXiv.org:2612.23840v1",
+        "oai:arXiv.org:2612.23840v2",
         "oai:arXiv.org:2612.23848v1",
         "oai:arXiv.org:2612.24145v1",
         "oai:arXiv.org:2612.24854v1",
@@ -2797,6 +2803,7 @@
         "oai:arXiv.org:2612.41889v1",
         "oai:arXiv.org:2612.41989v1",
         "oai:arXiv.org:2612.42033v1",
+        "oai:arXiv.org:2612.42033v2",
         "oai:arXiv.org:2612.42062v1",
         "oai:arXiv.org:2612.42172v1",
         "oai:arXiv.org:2612.42552v1",
@@ -2804,9 +2811,19 @@
         "oai:arXiv.org:2612.43155v1",
         "oai:arXiv.org:2612.44260v1",
         "oai:arXiv.org:2612.44623v1",
-        "oai:arXiv.org:2612.44732v1"
+        "oai:arXiv.org:2612.44732v1",
+        "oai:arXiv.org:2612.45526v1",
+        "oai:arXiv.org:2612.45623v1",
+        "oai:arXiv.org:2612.45641v1",
+        "oai:arXiv.org:2612.45682v1",
+        "oai:arXiv.org:2612.46058v1",
+        "oai:arXiv.org:2612.46143v1",
+        "oai:arXiv.org:2612.46261v1",
+        "oai:arXiv.org:2612.46666v1",
+        "oai:arXiv.org:2612.46677v1",
+        "oai:arXiv.org:2612.46945v1"
       ],
-      "last_checked": "2026-12-29T13:42:21.038847+00:00"
+      "last_checked": "2026-12-30T09:32:30.559836+00:00"
     },
     "youtube-jasst": {
       "sent_guids": [
