@@ -753,6 +753,7 @@
     "https://zenn.dev/akinori901/articles/20260914-00mu0ktj",
     "https://zenn.dev/akinori901/articles/20261005-20261005",
     "https://zenn.dev/akinori901/articles/20261009-plan068",
+    "https://zenn.dev/akinori901/articles/20261024-00mvllt0",
     "https://zenn.dev/akira_papa/articles/aae2458b546167",
     "https://zenn.dev/akring/articles/11e668bae28707",
     "https://zenn.dev/akring/articles/2bca6f38f3a347",
@@ -1833,6 +1834,7 @@
     "https://zenn.dev/rets/articles/d00f322961513e",
     "https://zenn.dev/revo1290/articles/a8f3c2d91b4e7f",
     "https://zenn.dev/revo1290/articles/slicetest-between-unit-and-e2e",
+    "https://zenn.dev/rhirahira/articles/digital-agency-ai-dev-guide-04",
     "https://zenn.dev/ria_dev/articles/echo-oss-release",
     "https://zenn.dev/rikitoro/articles/1b19247ec3899a",
     "https://zenn.dev/riko111/articles/5ec7158ba72dba",
@@ -2284,7 +2286,7 @@
     "https://zenn.dev/zoetaka38/articles/a5f0c8c3ea4156",
     "https://zenn.dev/zzzzzzz/articles/b6787a4be71109"
   ],
-  "last_checked": "2026-12-31T15:27:32.491898+00:00",
+  "last_checked": "2027-01-01T11:25:18.548520+00:00",
   "version": 2,
   "feeds": {
     "release-playwright": {
@@ -2427,6 +2429,7 @@
         "oai:arXiv.org:2606.06747v3",
         "oai:arXiv.org:2606.08590v2",
         "oai:arXiv.org:2606.16364v3",
+        "oai:arXiv.org:2606.25239v2",
         "oai:arXiv.org:2607.00107v4",
         "oai:arXiv.org:2607.00107v5",
         "oai:arXiv.org:2607.00511v3",
@@ -2457,6 +2460,7 @@
         "oai:arXiv.org:2608.13077v3",
         "oai:arXiv.org:2608.25880v2",
         "oai:arXiv.org:2608.27086v3",
+        "oai:arXiv.org:2608.28800v2",
         "oai:arXiv.org:2609.01087v2",
         "oai:arXiv.org:2609.04218v4",
         "oai:arXiv.org:2609.10969v2",
@@ -2529,6 +2533,7 @@
         "oai:arXiv.org:2611.19875v1",
         "oai:arXiv.org:2611.19960v1",
         "oai:arXiv.org:2611.20195v1",
+        "oai:arXiv.org:2611.20455v2",
         "oai:arXiv.org:2611.20501v1",
         "oai:arXiv.org:2611.20613v1",
         "oai:arXiv.org:2611.20856v1",
@@ -2855,6 +2860,7 @@
         "oai:arXiv.org:2612.42872v1",
         "oai:arXiv.org:2612.43155v1",
         "oai:arXiv.org:2612.44260v1",
+        "oai:arXiv.org:2612.44260v2",
         "oai:arXiv.org:2612.44623v1",
         "oai:arXiv.org:2612.44732v1",
         "oai:arXiv.org:2612.45526v1",
@@ -2870,6 +2876,7 @@
         "oai:arXiv.org:2612.47195v1",
         "oai:arXiv.org:2612.47475v1",
         "oai:arXiv.org:2612.47494v1",
+        "oai:arXiv.org:2612.47494v2",
         "oai:arXiv.org:2612.47503v1",
         "oai:arXiv.org:2612.47558v1",
         "oai:arXiv.org:2612.47646v1",
@@ -2878,9 +2885,20 @@
         "oai:arXiv.org:2612.48244v1",
         "oai:arXiv.org:2612.48267v1",
         "oai:arXiv.org:2612.48987v1",
-        "oai:arXiv.org:2612.49058v1"
+        "oai:arXiv.org:2612.49058v1",
+        "oai:arXiv.org:2612.49335v1",
+        "oai:arXiv.org:2612.49418v1",
+        "oai:arXiv.org:2612.49502v1",
+        "oai:arXiv.org:2612.49863v1",
+        "oai:arXiv.org:2612.49872v1",
+        "oai:arXiv.org:2612.50184v1",
+        "oai:arXiv.org:2612.50330v1",
+        "oai:arXiv.org:2612.50666v1",
+        "oai:arXiv.org:2612.50995v1",
+        "oai:arXiv.org:2612.51015v1",
+        "oai:arXiv.org:2612.51150v1"
       ],
-      "last_checked": "2026-12-31T06:49:15.477965+00:00"
+      "last_checked": "2027-01-01T11:25:54.169820+00:00"
     },
     "youtube-jasst": {
       "sent_guids": [
