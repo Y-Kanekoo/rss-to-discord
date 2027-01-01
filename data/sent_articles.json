@@ -1330,6 +1330,7 @@
     "https://zenn.dev/kantenworks/articles/66acf19a84b509",
     "https://zenn.dev/kantenworks/articles/dc7c87e881eb63",
     "https://zenn.dev/karamage/articles/4788b0b791ef2d",
+    "https://zenn.dev/karamage/articles/49662933e2b0ae",
     "https://zenn.dev/karamage/articles/73027ee36796dc",
     "https://zenn.dev/karamage/articles/a48a8f7b59d2e4",
     "https://zenn.dev/karamage/articles/ac71f1c89c73ff",
@@ -1392,6 +1393,7 @@
     "https://zenn.dev/kiritani_r/articles/a864ebf0df9027",
     "https://zenn.dev/kisaburo_y/articles/rebuild-lost-lisp-from-exe",
     "https://zenn.dev/kishimin/articles/ad61bdb2397f13",
+    "https://zenn.dev/kishimin/articles/ccb5ec391ae4e4",
     "https://zenn.dev/kissa_hitotoki/articles/b217f40176624c",
     "https://zenn.dev/kissa_hitotoki/books/8115f8face0439",
     "https://zenn.dev/kitakita3110/articles/54c4f9688dab9f",
@@ -1852,6 +1854,7 @@
     "https://zenn.dev/rna4219/articles/f4a45fd0c0196d",
     "https://zenn.dev/room310/articles/diff-zero-is-not-a-pass-condition",
     "https://zenn.dev/ruiyazi/articles/ace129786074b3",
+    "https://zenn.dev/ruke79/articles/spring-boot-4-compiled-but-broken",
     "https://zenn.dev/rymetry/articles/58dca9f40c78e6",
     "https://zenn.dev/rymetry/articles/5e457a91538a70",
     "https://zenn.dev/ryo33/articles/tauto-eure-test-cases",
@@ -2286,7 +2289,7 @@
     "https://zenn.dev/zoetaka38/articles/a5f0c8c3ea4156",
     "https://zenn.dev/zzzzzzz/articles/b6787a4be71109"
   ],
-  "last_checked": "2027-01-01T11:25:18.548520+00:00",
+  "last_checked": "2027-01-01T20:01:40.342915+00:00",
   "version": 2,
   "feeds": {
     "release-playwright": {
