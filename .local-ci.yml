@@ -2,7 +2,7 @@
 # skip の段階は docs/TESTING.md のスキップ記録と合わせて、整備したら外す。
 fail_fast: true
 setup:
-  - uv sync --locked --dev
+  - uv sync --locked --no-dev
 jobs:
   lint:
     kind: lint
@@ -19,11 +19,11 @@ jobs:
   secrets:
     kind: lint
     stage: static
-    run: "uv run --locked python scripts/scan_secrets.py"
+    run: "uv run --locked --no-dev python scripts/scan_secrets.py"
   unit:
     kind: test
     stage: unit
-    run: "uv run --locked pytest"
+    run: "uv run --locked --no-dev python -m unittest discover -s tests -v"
   api:
     kind: api
     stage: api
