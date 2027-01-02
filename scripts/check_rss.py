@@ -26,11 +26,27 @@ RATE_LIMIT_INTERVAL = 2.0
 EMBED_COLOR = 0x5865F2
 DESCRIPTION_MAX_LENGTH = 300
 FETCH_TIMEOUT = 20
-CATEGORY_COLORS = {"ja_blog": 0x7ED321, "release": 0x2EA44F,
-                   "arxiv": 0xB31B1B, "youtube": 0xFF0000, "event": 0xF5A623}
-ARXIV_KEYWORDS = ("test", "testing", "fuzzing", "mutation", "coverage",
-                  "regression", "assertion", "flaky", "oracle",
-                  "test generation", "test automation", "test case")
+CATEGORY_COLORS = {
+    "ja_blog": 0x7ED321,
+    "release": 0x2EA44F,
+    "arxiv": 0xB31B1B,
+    "youtube": 0xFF0000,
+    "event": 0xF5A623,
+}
+ARXIV_KEYWORDS = (
+    "test",
+    "testing",
+    "fuzzing",
+    "mutation",
+    "coverage",
+    "regression",
+    "assertion",
+    "flaky",
+    "oracle",
+    "test generation",
+    "test automation",
+    "test case",
+)
 
 
 class StateError(ValueError):
@@ -41,11 +57,14 @@ def validate_state(state: object) -> dict:
     if not isinstance(state, dict):
         raise StateError("state_invalid")
     guids = state.get("sent_guids")
-    if not isinstance(guids, list) or any(not isinstance(g, str) or not g for g in guids):
+    if not isinstance(guids, list) or any(
+        not isinstance(g, str) or not g for g in guids
+    ):
         raise StateError("state_invalid")
     if "last_checked" not in state or not (
         state["last_checked"] is None
-        or isinstance(state["last_checked"], str) and bool(state["last_checked"])
+        or isinstance(state["last_checked"], str)
+        and bool(state["last_checked"])
     ):
         raise StateError("state_invalid")
     if state["last_checked"] is not None:
@@ -54,12 +73,21 @@ def validate_state(state: object) -> dict:
         except ValueError as error:
             raise StateError("state_invalid") from error
     if "version" in state or "feeds" in state:
-        if type(state.get("version")) is not int or state["version"] != 2 or not isinstance(state.get("feeds"), dict):
+        if (
+            type(state.get("version")) is not int
+            or state["version"] != 2
+            or not isinstance(state.get("feeds"), dict)
+        ):
             raise StateError("state_invalid")
         for feed_id, feed_state in state["feeds"].items():
-            if (not isinstance(feed_id, str) or not re.fullmatch(r"[a-z0-9-]+", feed_id)
-                    or feed_id == "ja-blog" or not isinstance(feed_state, dict)
-                    or "version" in feed_state or "feeds" in feed_state):
+            if (
+                not isinstance(feed_id, str)
+                or not re.fullmatch(r"[a-z0-9-]+", feed_id)
+                or feed_id == "ja-blog"
+                or not isinstance(feed_state, dict)
+                or "version" in feed_state
+                or "feeds" in feed_state
+            ):
                 raise StateError("state_invalid")
             validate_state(feed_state)
     return state
@@ -82,21 +110,30 @@ def load_feeds_config(path: str) -> list[dict]:
                 raise ValueError("invalid_config")
             feed = {**defaults, **item}
             feed_id = feed.get("id")
-            if (not isinstance(feed_id, str) or not re.fullmatch(r"[a-z0-9-]+", feed_id)
-                    or feed_id in ids or not isinstance(feed.get("url"), str)
-                    or not feed["url"].startswith("https://")
-                    or not isinstance(feed.get("webhook_env"), str)
-                    or not re.fullmatch(r"DISCORD_WEBHOOK_[A-Z_]+", feed["webhook_env"])
-                    or not isinstance(feed.get("category"), str)
-                    or feed["category"] not in CATEGORY_COLORS
-                    or not isinstance(feed.get("enabled", True), bool)):
+            if (
+                not isinstance(feed_id, str)
+                or not re.fullmatch(r"[a-z0-9-]+", feed_id)
+                or feed_id in ids
+                or not isinstance(feed.get("url"), str)
+                or not feed["url"].startswith("https://")
+                or not isinstance(feed.get("webhook_env"), str)
+                or not re.fullmatch(r"DISCORD_WEBHOOK_[A-Z_]+", feed["webhook_env"])
+                or not isinstance(feed.get("category"), str)
+                or feed["category"] not in CATEGORY_COLORS
+                or not isinstance(feed.get("enabled", True), bool)
+            ):
                 raise ValueError("invalid_config")
             ids.add(feed_id)
             for key in ("max_articles_first_run", "rate_limit_interval"):
                 value = feed.get(key)
-                if (isinstance(value, bool) or not isinstance(value, (int, float))
-                        or not math.isfinite(value) or value < 0
-                        or key == "max_articles_first_run" and (not isinstance(value, int) or value < 1)):
+                if (
+                    isinstance(value, bool)
+                    or not isinstance(value, (int, float))
+                    or not math.isfinite(value)
+                    or value < 0
+                    or key == "max_articles_first_run"
+                    and (not isinstance(value, int) or value < 1)
+                ):
                     raise ValueError("invalid_config")
             if feed.get("enabled", True):
                 feeds.append(feed)
@@ -105,10 +142,17 @@ def load_feeds_config(path: str) -> list[dict]:
         return feeds
     except FileNotFoundError:
         # 単一フィード構成で配布されたスクリプトも引き続き実行できる。
-        return [{"id": "ja-blog", "name": "テスト・QAブログ", "url": RSS_URL,
-                 "category": "ja_blog", "webhook_env": "DISCORD_WEBHOOK_BLOG",
-                 "max_articles_first_run": MAX_ARTICLES_FIRST_RUN,
-                 "rate_limit_interval": RATE_LIMIT_INTERVAL}]
+        return [
+            {
+                "id": "ja-blog",
+                "name": "テスト・QAブログ",
+                "url": RSS_URL,
+                "category": "ja_blog",
+                "webhook_env": "DISCORD_WEBHOOK_BLOG",
+                "max_articles_first_run": MAX_ARTICLES_FIRST_RUN,
+                "rate_limit_interval": RATE_LIMIT_INTERVAL,
+            }
+        ]
     except (OSError, UnicodeError, yaml.YAMLError, ValueError) as error:
         raise ValueError("feeds_config_invalid") from error
 
@@ -117,8 +161,9 @@ def get_feed_state(state: dict, feed_id: str) -> dict:
     """旧状態は ja-blog の履歴としてそのまま使う。"""
     if feed_id == "ja-blog":
         return state
-    return state.setdefault("feeds", {}).setdefault(feed_id,
-        {"sent_guids": [], "last_checked": None})
+    return state.setdefault("feeds", {}).setdefault(
+        feed_id, {"sent_guids": [], "last_checked": None}
+    )
 
 
 def get_entry_guid(entry: feedparser.FeedParserDict) -> str | None:
@@ -167,8 +212,13 @@ def save_state(path: str, state: dict) -> None:
     target.parent.mkdir(parents=True, exist_ok=True)
     temporary = None
     try:
-        with tempfile.NamedTemporaryFile(mode="w", encoding="utf-8", dir=target.parent,
-                                         prefix=".sent-state-", delete=False) as f:
+        with tempfile.NamedTemporaryFile(
+            mode="w",
+            encoding="utf-8",
+            dir=target.parent,
+            prefix=".sent-state-",
+            delete=False,
+        ) as f:
             temporary = f.name
             json.dump(state, f, ensure_ascii=False, indent=2)
             f.write("\n")
@@ -192,17 +242,24 @@ def fetch_feed(url: str) -> feedparser.FeedParserDict:
             socket.setdefaulttimeout(previous_timeout)
     else:
         feed = feedparser.parse(url)
-    if (feed.get("status", 200) >= 400 or not feed.get("version")
-            or (feed.bozo and not feed.entries)):
+    if (
+        feed.get("status", 200) >= 400
+        or not feed.get("version")
+        or (feed.bozo and not feed.entries)
+    ):
         raise RuntimeError("feed_unavailable_or_invalid")
     return feed
 
 
-def build_embed(entry: feedparser.FeedParserDict, feed_config: dict | None = None) -> dict:
+def build_embed(
+    entry: feedparser.FeedParserDict, feed_config: dict | None = None
+) -> dict:
     """RSS記事からDiscord Embedオブジェクトを構築"""
     # タイトルから出典元を分離
     category = feed_config.get("category", "ja_blog") if feed_config else "ja_blog"
-    title_parts = entry.title.rsplit(" | ", 1) if category == "ja_blog" else [entry.title]
+    title_parts = (
+        entry.title.rsplit(" | ", 1) if category == "ja_blog" else [entry.title]
+    )
     article_title = title_parts[0]
     source = title_parts[1] if len(title_parts) > 1 else ""
     if feed_config:
@@ -224,7 +281,9 @@ def build_embed(entry: feedparser.FeedParserDict, feed_config: dict | None = Non
             timestamp = dt.isoformat()
         except Exception:
             try:
-                timestamp = datetime.fromisoformat(pub_date.replace("Z", "+00:00")).isoformat()
+                timestamp = datetime.fromisoformat(
+                    pub_date.replace("Z", "+00:00")
+                ).isoformat()
             except (ValueError, TypeError, AttributeError):
                 pass
 
@@ -232,7 +291,9 @@ def build_embed(entry: feedparser.FeedParserDict, feed_config: dict | None = Non
         "title": article_title[:256],
         "url": entry.link,
         "description": description,
-        "color": CATEGORY_COLORS.get(category, EMBED_COLOR) if feed_config else EMBED_COLOR,
+        "color": CATEGORY_COLORS.get(category, EMBED_COLOR)
+        if feed_config
+        else EMBED_COLOR,
     }
 
     if source:
@@ -245,7 +306,12 @@ def build_embed(entry: feedparser.FeedParserDict, feed_config: dict | None = Non
     img_url = thumbnails[0].get("url", "") if thumbnails else ""
     if not img_url and hasattr(entry, "enclosures") and entry.enclosures:
         img_url = entry.enclosures[0].get("url", "")
-    if isinstance(img_url, str) and img_url and not img_url.startswith("data:") and len(img_url) < 2000:
+    if (
+        isinstance(img_url, str)
+        and img_url
+        and not img_url.startswith("data:")
+        and len(img_url) < 2000
+    ):
         embed["thumbnail"] = {"url": img_url}
 
     return embed
@@ -264,8 +330,12 @@ def send_to_discord(webhook_url: str, embed: dict) -> None:
         )
         if response.status_code == 429 and attempt == 0:
             retry_after = response.json().get("retry_after", 5)
-            if (isinstance(retry_after, bool) or not isinstance(retry_after, (int, float))
-                    or not math.isfinite(retry_after) or not 0 <= retry_after <= 60):
+            if (
+                isinstance(retry_after, bool)
+                or not isinstance(retry_after, (int, float))
+                or not math.isfinite(retry_after)
+                or not 0 <= retry_after <= 60
+            ):
                 raise ValueError("invalid_retry_after")
             time.sleep(retry_after)
             continue
@@ -276,8 +346,16 @@ def send_to_discord(webhook_url: str, embed: dict) -> None:
 
 
 def main(*, dry_run: bool = False) -> int:
-    result = {"status": "ok", "dry_run": dry_run, "selected": 0, "sent": 0,
-              "failed": 0, "delivery_unknown": 0, "unpersisted_sent": 0, "errors": []}
+    result = {
+        "status": "ok",
+        "dry_run": dry_run,
+        "selected": 0,
+        "sent": 0,
+        "failed": 0,
+        "delivery_unknown": 0,
+        "unpersisted_sent": 0,
+        "errors": [],
+    }
     feed_results: dict[str, dict[str, int | str]] = {}
 
     def fail(code: str) -> None:
@@ -293,9 +371,13 @@ def main(*, dry_run: bool = False) -> int:
         if summary_path:
             try:
                 with open(summary_path, "a", encoding="utf-8") as summary:
-                    summary.write("## RSS フィード処理結果\n\n| フィード | 選択 | 送信 | 状態 |\n|---|---:|---:|---|\n")
+                    summary.write(
+                        "## RSS フィード処理結果\n\n| フィード | 選択 | 送信 | 状態 |\n|---|---:|---:|---|\n"
+                    )
                     for feed_id, feed_result in feed_results.items():
-                        summary.write(f"| {feed_id} | {feed_result['selected']} | {feed_result['sent']} | {feed_result['status']} |\n")
+                        summary.write(
+                            f"| {feed_id} | {feed_result['selected']} | {feed_result['sent']} | {feed_result['status']} |\n"
+                        )
             except OSError:
                 fail("summary_write_failed")
                 result["status"] = "failed"
@@ -351,8 +433,13 @@ def main(*, dry_run: bool = False) -> int:
                 if guid not in seen:
                     seen.add(guid)
                     new_entries.append((guid, entry))
-            new_entries.sort(key=lambda item: item[1].get("published_parsed")
-                             or item[1].get("updated_parsed") or ())
+            new_entries.sort(
+                key=lambda item: (
+                    item[1].get("published_parsed")
+                    or item[1].get("updated_parsed")
+                    or ()
+                )
+            )
         except Exception:
             feed_results[feed_id]["status"] = "feed_unavailable_or_invalid"
             fail("feed_unavailable_or_invalid")
@@ -420,6 +507,10 @@ def main(*, dry_run: bool = False) -> int:
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--dry-run", action="store_true", help="Fetch and count only; never send or save state")
+    parser.add_argument(
+        "--dry-run",
+        action="store_true",
+        help="Fetch and count only; never send or save state",
+    )
     args = parser.parse_args()
     sys.exit(main(dry_run=args.dry_run))
