@@ -16,7 +16,12 @@ import requests
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 import check_rss
+from _tls_harness import PUBLIC_IP
 from test_check_rss import entry
+
+# 形式は正しく、秘匿の検査で探す文字列をトークンに持つ合成 URL。
+SECRET_WEBHOOK = "https://discord.com/api/webhooks/100000000000000000/secret-token"
+FETCHED = check_rss.FetchResult(b"offline", "https://example.invalid/rss", "")
 
 
 class FailureContractTests(unittest.TestCase):
@@ -35,7 +40,7 @@ class FailureContractTests(unittest.TestCase):
         self.enterContext(
             patch.dict(
                 os.environ,
-                {"DISCORD_WEBHOOK_URL": "https://example.invalid/secret-token"},
+                {"DISCORD_WEBHOOK_URL": SECRET_WEBHOOK},
                 clear=True,
             )
         )
@@ -251,18 +256,24 @@ class FailureContractTests(unittest.TestCase):
 
     def test_http_feed_error_is_not_empty_success(self):
         feed = feedparser.FeedParserDict(status=503, bozo=False, entries=[])
-        with patch.object(check_rss.feedparser, "parse", return_value=feed):
+        with (
+            patch.object(check_rss, "_fetch_feed_bytes", return_value=FETCHED),
+            patch.object(check_rss.feedparser, "parse", return_value=feed),
+        ):
             self.assertEqual(check_rss.main(), 1)
+        self.assertEqual(
+            json.loads(self.out.getvalue())["errors"], ["feed_unavailable_or_invalid"]
+        )
 
     def test_two_rate_limits_fail_after_one_retry(self):
         limited = Mock(status_code=429)
         limited.json.return_value = {"retry_after": 0.1}
         limited.raise_for_status.side_effect = requests.HTTPError("secret-token")
         with patch.object(
-            check_rss.requests, "post", side_effect=[limited, limited]
+            check_rss, "_post_webhook", side_effect=[limited, limited]
         ) as post:
             with self.assertRaises(requests.HTTPError):
-                check_rss.send_to_discord("https://example.invalid/secret-token", {})
+                check_rss.send_to_discord(SECRET_WEBHOOK, {})
         self.assertEqual(post.call_count, 2)
 
     def test_invalid_retry_after_is_not_slept_or_retried(self):
@@ -272,23 +283,25 @@ class FailureContractTests(unittest.TestCase):
                 response.json.return_value = {"retry_after": value}
                 with (
                     patch.object(
-                        check_rss.requests, "post", return_value=response
+                        check_rss, "_post_webhook", return_value=response
                     ) as post,
                     patch.object(check_rss.time, "sleep") as sleep,
                 ):
                     with self.assertRaises(ValueError):
-                        check_rss.send_to_discord(
-                            "https://example.invalid/secret-token", {}
-                        )
+                        check_rss.send_to_discord(SECRET_WEBHOOK, {})
                     post.assert_called_once()
                     sleep.assert_not_called()
 
     def test_redirect_is_not_accepted_as_delivery(self):
-        with patch.object(
-            check_rss.requests, "post", return_value=Mock(status_code=302)
-        ) as post:
+        resolved = [(socket.AF_INET, socket.SOCK_STREAM, 6, "", (PUBLIC_IP, 443))]
+        redirected = Mock(status_code=302)
+        with (
+            patch.object(socket, "getaddrinfo", return_value=resolved),
+            patch.object(requests.Session, "request", return_value=redirected) as post,
+        ):
             with self.assertRaises(requests.HTTPError):
-                check_rss.send_to_discord("https://example.invalid/secret-token", {})
+                check_rss.send_to_discord(SECRET_WEBHOOK, {})
+        post.assert_called_once()
         self.assertFalse(post.call_args.kwargs["allow_redirects"])
 
     def test_invalid_entry_does_not_prevent_other_success(self):
@@ -303,19 +316,21 @@ class FailureContractTests(unittest.TestCase):
         )
 
     def test_non_feed_document_is_not_no_news_success(self):
-        with patch.object(
-            check_rss.feedparser,
-            "parse",
-            return_value=feedparser.parse(b"<html><body>Unavailable</body></html>"),
+        document = feedparser.parse(b"<html><body>Unavailable</body></html>")
+        with (
+            patch.object(check_rss, "_fetch_feed_bytes", return_value=FETCHED),
+            patch.object(check_rss.feedparser, "parse", return_value=document),
         ):
             self.assertEqual(check_rss.main(), 1)
         self.assertEqual(
             json.loads(self.out.getvalue())["errors"], ["feed_unavailable_or_invalid"]
         )
+        self.assertIn("feed=ja-blog reason=parse\n", self.err.getvalue())
 
     def test_valid_empty_feed_is_success(self):
         xml = b'<rss version="2.0"><channel><title>Empty</title><link>https://example.invalid</link><description>Empty</description></channel></rss>'
         with (
+            patch.object(check_rss, "_fetch_feed_bytes", return_value=FETCHED),
             patch.object(
                 check_rss.feedparser, "parse", return_value=feedparser.parse(xml)
             ),

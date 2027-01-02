@@ -17,6 +17,8 @@ import requests
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 import check_rss
 
+from _tls_harness import BLOG_WEBHOOK, PUBLIC_IP
+
 
 def entry(index=1, **overrides):
     fields = {
@@ -59,11 +61,7 @@ class OfflineTests(unittest.TestCase):
     def run_main(self, entries, saved=None, error=None):
         if saved is not None:
             check_rss.save_state(str(self.state), saved)
-        self.enterContext(
-            patch.dict(
-                os.environ, {"DISCORD_WEBHOOK_URL": "https://example.invalid/webhook"}
-            )
-        )
+        self.enterContext(patch.dict(os.environ, {"DISCORD_WEBHOOK_URL": BLOG_WEBHOOK}))
         fetch = self.enterContext(
             patch.object(
                 check_rss,
@@ -100,16 +98,28 @@ class OfflineTests(unittest.TestCase):
             check_rss.feedparser, "parse", wraps=feedparser.parse
         ) as parse:
             parsed = check_rss.fetch_feed(xml)
-        parse.assert_called_once_with(xml)
+        parse.assert_called_once()
+        source = parse.call_args.args[0]
+        # bytes のまま渡すとファイル名として開かれ得るため、ストリームに包む。
+        self.assertIsInstance(source, io.BytesIO)
+        self.assertEqual(source.getvalue(), xml)
+        self.assertEqual(parse.call_args.kwargs, {})
         self.assertEqual(parsed.entries[0].title, "Offline")
 
     def test_invalid_feed_fails(self):
         invalid = feedparser.FeedParserDict(
             bozo=True, entries=[], bozo_exception=ValueError("invalid")
         )
-        with patch.object(check_rss.feedparser, "parse", return_value=invalid):
-            with self.assertRaises(RuntimeError):
-                check_rss.fetch_feed("https://example.invalid/rss")
+        url = "https://example.invalid/rss"
+        fetched = check_rss.FetchResult(b"broken", url, "")
+        with (
+            patch.object(check_rss, "_fetch_feed_bytes", return_value=fetched),
+            patch.object(check_rss.feedparser, "parse", return_value=invalid),
+        ):
+            with self.assertRaises(RuntimeError) as raised:
+                check_rss.fetch_feed(url)
+        self.assertEqual(str(raised.exception), "feed_unavailable_or_invalid")
+        self.assertEqual(raised.exception.reason, "parse")
 
     def test_embed_preserves_title_source_date(self):
         embed = check_rss.build_embed(entry())
@@ -129,18 +139,28 @@ class OfflineTests(unittest.TestCase):
         self.assertNotIn("thumbnail", embed)
 
     def test_send_constructs_expected_request(self):
+        payload = {"embeds": [{"title": "Offline"}], "allowed_mentions": {"parse": []}}
         response = Mock(status_code=204)
-        with patch.object(check_rss.requests, "post", return_value=response) as post:
-            check_rss.send_to_discord(
-                "https://example.invalid/webhook", {"title": "Offline"}
-            )
-        post.assert_called_once_with(
-            "https://example.invalid/webhook",
-            json={"embeds": [{"title": "Offline"}]},
-            headers={"Content-Type": "application/json"},
-            timeout=30,
-            allow_redirects=False,
-        )
+        with patch.object(check_rss, "_post_webhook", return_value=response) as post:
+            check_rss.send_to_discord(BLOG_WEBHOOK, {"title": "Offline"})
+        post.assert_called_once_with(BLOG_WEBHOOK, payload)
+        response.raise_for_status.assert_called_once()
+
+        # 実際の送信境界でも、ヘッダ・制限時間・リダイレクト禁止を確認する。
+        resolved = [(socket.AF_INET, socket.SOCK_STREAM, 6, "", (PUBLIC_IP, 443))]
+        response = Mock(status_code=204)
+        with (
+            patch.object(socket, "getaddrinfo", return_value=resolved),
+            patch.object(requests.Session, "request", return_value=response) as request,
+        ):
+            check_rss.send_to_discord(BLOG_WEBHOOK, {"title": "Offline"})
+        request.assert_called_once()
+        self.assertEqual(request.call_args.args, ("POST", BLOG_WEBHOOK))
+        options = request.call_args.kwargs
+        self.assertEqual(options["json"], payload)
+        self.assertEqual(options["headers"]["Content-Type"], "application/json")
+        self.assertEqual(options["timeout"], (5.0, 20.0))
+        self.assertIs(options["allow_redirects"], False)
         response.raise_for_status.assert_called_once()
 
     def test_requests_prepares_webhook_payload_without_credentials(self):
@@ -164,9 +184,9 @@ class OfflineTests(unittest.TestCase):
         limited.json.return_value = {"retry_after": 1.5}
         ok = Mock(status_code=204)
         with patch.object(
-            check_rss.requests, "post", side_effect=[limited, ok]
+            check_rss, "_post_webhook", side_effect=[limited, ok]
         ) as post:
-            check_rss.send_to_discord("https://example.invalid/webhook", {})
+            check_rss.send_to_discord(BLOG_WEBHOOK, {})
         self.assertEqual(post.call_count, 2)
         self.sleep.assert_called_once_with(1.5)
         ok.raise_for_status.assert_called_once()
@@ -212,9 +232,7 @@ class OfflineTests(unittest.TestCase):
 
     def test_fetch_failure_does_not_write_state(self):
         with (
-            patch.dict(
-                os.environ, {"DISCORD_WEBHOOK_URL": "https://example.invalid/webhook"}
-            ),
+            patch.dict(os.environ, {"DISCORD_WEBHOOK_URL": BLOG_WEBHOOK}),
             patch.object(
                 check_rss, "fetch_feed", side_effect=RuntimeError("mock fetch failure")
             ),

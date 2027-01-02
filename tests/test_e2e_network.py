@@ -383,7 +383,8 @@ class E2E05BodyLimitTests(E2ECase):
         self.assertEqual(flushes, [])
 
     def test_declared_oversize_is_refused_without_reading_the_body(self):
-        self.serve(bytes(256 * 1024), ("Content-Length", "999999999"))
+        # 本文も上限を超えて送り、読みながらの打切りと事前拒否を区別する。
+        self.serve(bytes(6 * 1024 * 1024), ("Content-Length", "999999999"))
         with count_body_bytes() as sizes:
             error = self.catch(lambda: check_rss.fetch_feed(FEED_URL))
         self.assert_rejected(error, "ResponseTooLargeError", "too_large")
@@ -415,9 +416,9 @@ class E2E05BodyLimitTests(E2ECase):
 
 
 class E2E05bDeadlineTests(E2ECase):
-    def assert_deadline(self):
+    def assert_deadline(self, *, read=1.0):
         started = time.monotonic()
-        with time_limits(total=1.0, read=1.0):
+        with time_limits(total=1.0, read=read):
             try:
                 fetch_once(FEED_URL)
                 error = None
@@ -438,6 +439,12 @@ class E2E05bDeadlineTests(E2ECase):
         server = self.feed_server()
         server.route("/feed.xml", drip_body(server))
         self.assert_deadline()
+
+    def test_silent_server_is_cut_before_the_read_timeout(self):
+        # 読取りの制限時間が長くても、残りの全体期限を優先する。
+        server = self.feed_server()
+        server.route("/feed.xml", lambda _handler: server.stopping.wait(10))
+        self.assert_deadline(read=5.0)
 
     def test_stalled_addresses_share_the_total_deadline(self):
         addresses = [PUBLIC_IP, OTHER_PUBLIC_IP, THIRD_PUBLIC_IP]

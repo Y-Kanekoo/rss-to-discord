@@ -382,7 +382,7 @@ class LocalInternet:
     def host(self, name: str, addresses: list[str], port: int = 443) -> None:
         self.dns[name] = addresses
         for address in addresses:
-            self.routes.setdefault((address, 443), port)
+            self.routes[(address, 443)] = port
 
     @contextlib.contextmanager
     def active(self) -> Iterator[LocalInternet]:

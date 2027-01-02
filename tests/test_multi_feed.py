@@ -9,7 +9,7 @@ import socket
 import sys
 import tempfile
 import unittest
-from unittest.mock import call, patch
+from unittest.mock import patch
 
 import feedparser
 import requests
@@ -17,6 +17,10 @@ import requests
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 import check_rss
 import persist_state
+
+# 形式は正しく、秘匿の検査で探す文字列をトークンに持つ合成 URL。
+LEGACY_WEBHOOK = "https://discord.com/api/webhooks/100000000000000000/legacy-secret"
+RELEASE_WEBHOOK = "https://discord.com/api/webhooks/100000000000000001/release-secret"
 
 
 class MultiFeedTests(unittest.TestCase):
@@ -66,8 +70,8 @@ class MultiFeedTests(unittest.TestCase):
             patch.dict(
                 os.environ,
                 {
-                    "DISCORD_WEBHOOK_URL": "https://example.invalid/legacy-secret",
-                    "DISCORD_WEBHOOK_RELEASE": "https://example.invalid/release-secret",
+                    "DISCORD_WEBHOOK_URL": LEGACY_WEBHOOK,
+                    "DISCORD_WEBHOOK_RELEASE": RELEASE_WEBHOOK,
                 },
                 clear=True,
             )
@@ -95,7 +99,7 @@ class MultiFeedTests(unittest.TestCase):
         self.assertEqual(send.call_count, 4)
 
     def test_feed_failure_does_not_block_other_feed_but_exits_nonzero(self):
-        def fetch(url):
+        def fetch(url, **_options):
             if url.endswith("blog"):
                 raise requests.Timeout("https://example.invalid/private-feed")
             return self.sample
@@ -116,7 +120,7 @@ class MultiFeedTests(unittest.TestCase):
         self.assertNotIn("private-feed", self.out.getvalue() + self.err.getvalue())
 
     def test_http_error_never_logs_webhook_url_or_entry_content(self):
-        secret = "https://example.invalid/legacy-secret"
+        secret = LEGACY_WEBHOOK
         self.path.write_text(
             json.dumps({"sent_guids": [], "last_checked": "2026-10-01"})
         )
@@ -127,12 +131,12 @@ class MultiFeedTests(unittest.TestCase):
         success = requests.Response()
         success.status_code = 204
 
-        def post(url, **kwargs):
+        def post(url, _payload):
             return response if url == secret else success
 
         with (
             patch.object(check_rss, "fetch_feed", return_value=self.sample),
-            patch.object(check_rss.requests, "post", side_effect=post),
+            patch.object(check_rss, "_post_webhook", side_effect=post),
         ):
             self.assertEqual(check_rss.main(), 1)
         logs = self.out.getvalue() + self.err.getvalue()
@@ -246,20 +250,22 @@ class MultiFeedTests(unittest.TestCase):
         self.assertIn("channel_id=", youtube["url"])
 
     def test_fetch_timeout_is_restored_after_feed_error(self):
+        # 制限時間は接続ごとに設定し、プロセス全体の既定値には触れない。
         previous = socket.getdefaulttimeout()
+        url = "https://example.invalid/feed"
+        fetched = check_rss.FetchResult(b"offline", url, "")
         with (
+            patch.object(check_rss, "_fetch_feed_bytes", return_value=fetched),
             patch.object(
                 check_rss.feedparser, "parse", side_effect=ValueError("private-token")
             ),
             patch.object(
-                check_rss.socket, "setdefaulttimeout", wraps=socket.setdefaulttimeout
+                socket, "setdefaulttimeout", wraps=socket.setdefaulttimeout
             ) as set_timeout,
         ):
             with self.assertRaises(ValueError):
-                check_rss.fetch_feed("https://example.invalid/feed")
-        self.assertEqual(
-            set_timeout.call_args_list, [call(check_rss.FETCH_TIMEOUT), call(previous)]
-        )
+                check_rss.fetch_feed(url)
+        self.assertEqual(set_timeout.call_args_list, [])
         self.assertEqual(socket.getdefaulttimeout(), previous)
 
 
