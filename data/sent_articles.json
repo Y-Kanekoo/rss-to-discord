@@ -670,6 +670,7 @@
     "https://zenn.dev/135yshr/articles/78e3eb0a2a275a",
     "https://zenn.dev/20220227/articles/d08c1106d03628",
     "https://zenn.dev/336/articles/17991ee9b2fe04",
+    "https://zenn.dev/336/articles/776d320ac2ad62",
     "https://zenn.dev/336/articles/d018d8643c193f",
     "https://zenn.dev/38_38/articles/f9c9cfa0fa2482",
     "https://zenn.dev/38koo/articles/668b93e0b4ad1a",
@@ -1236,6 +1237,7 @@
     "https://zenn.dev/ishizakahiroshi/articles/20261005-dots-dev-flow",
     "https://zenn.dev/islaree/articles/dfa5a75d42e50e",
     "https://zenn.dev/isseimori/articles/3b01bf52b511a4",
+    "https://zenn.dev/isseimori/articles/e216178ac07751",
     "https://zenn.dev/itaraiguma/articles/ai-agent-tests-kept-growing",
     "https://zenn.dev/itaraiguma/articles/e2e-first-hid-duplicate-tabs",
     "https://zenn.dev/itaraiguma/articles/sitemap-md5-sqlite-emulation",
@@ -1456,6 +1458,7 @@
     "https://zenn.dev/kuromame_kunn/articles/4311c6161286ae",
     "https://zenn.dev/kuroniku_qa/articles/4dddf2cadd8e9e",
     "https://zenn.dev/kuu_dqx/books/tests-that-test-nothing",
+    "https://zenn.dev/kvl/articles/480743a964080b",
     "https://zenn.dev/kvl/articles/ed89372ad895a1",
     "https://zenn.dev/kyusuya/articles/fuzz-battle-invariants",
     "https://zenn.dev/kyusuya/articles/godot-button-signal-vs-click",
@@ -2262,6 +2265,7 @@
     "https://zenn.dev/yusuke_shiki/articles/spec-decision-deleted-and-approved",
     "https://zenn.dev/yusuke_shiki/articles/unreadable-directory-empty-array",
     "https://zenn.dev/yusuke_shiki/articles/zod4-json-schema-compat",
+    "https://zenn.dev/yutafukuda0914/articles/bread-planner-midnight",
     "https://zenn.dev/yutaka8484/articles/kobayashi-20261122-acceptance-criteria-genba",
     "https://zenn.dev/yutakacraft/articles/d6b106720c3358",
     "https://zenn.dev/yutwo_tech/articles/anipal-testing-strategy",
@@ -2289,7 +2293,7 @@
     "https://zenn.dev/zoetaka38/articles/a5f0c8c3ea4156",
     "https://zenn.dev/zzzzzzz/articles/b6787a4be71109"
   ],
-  "last_checked": "2027-01-01T20:01:40.342915+00:00",
+  "last_checked": "2027-01-02T01:17:38.539303+00:00",
   "version": 2,
   "feeds": {
     "release-playwright": {
