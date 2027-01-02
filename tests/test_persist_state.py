@@ -48,7 +48,7 @@ class PersistStateTests(unittest.TestCase):
 
     def configure(self, root):
         self.git(root, 'config', 'user.name', 'Offline Test')
-        self.git(root, 'config', 'user.email', 'test@example.invalid')
+        self.git(root, 'config', 'user.email', 'test@example.test')
 
     def write_state(self, root, guids, **extra):
         path = root / persist_state.STATE_PATH
@@ -190,7 +190,7 @@ class PersistStateTests(unittest.TestCase):
             persist_state.merge_states(remote, local)
 
     def test_git_failure_logs_are_redacted(self):
-        failure = subprocess.CalledProcessError(1, ['git'], stderr='https://secret-token@example.invalid')
+        failure = subprocess.CalledProcessError(1, ['git'], stderr='https://secret-token@example.test')
         with patch.object(persist_state.subprocess, 'run', side_effect=failure), contextlib.redirect_stdout(io.StringIO()) as out, contextlib.redirect_stderr(io.StringIO()) as err:
             with self.assertRaises(persist_state.PersistenceError) as raised:
                 persist_state.git(self.repo, 'fetch')
