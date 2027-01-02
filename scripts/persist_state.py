@@ -5,6 +5,10 @@ so concurrent code changes survive. An unrecoverable failure leaves a validated
 recovery snapshot for the existing workflow's artifact step.
 """
 
+from collections.abc import Iterator
+import contextlib
+from contextvars import ContextVar
+from dataclasses import dataclass, field
 import json
 import os
 from pathlib import Path
@@ -12,8 +16,16 @@ import subprocess
 import sys
 import tempfile
 from datetime import datetime, timezone
+from typing import Any
 
-from check_rss import load_state, save_state, validate_state
+from check_rss import (
+    load_state,
+    reject_symlinks,
+    safe_diagnostic,
+    save_state,
+    validate_state,
+    warn_oversized_state,
+)
 
 STATE_PATH = "data/sent_articles.json"
 RECOVERY_PATH = "recovery/sent_articles.json"
@@ -22,6 +34,93 @@ MAX_ATTEMPTS = 3
 
 class PersistenceError(RuntimeError):
     pass
+
+
+@dataclass(frozen=True)
+class _Credential:
+    askpass: str
+    token: str = field(repr=False)
+
+
+# persist() の実行中だけ設定する。git() の引数を変えずに認証方法を渡すために使う。
+_CREDENTIAL: ContextVar[_Credential | None] = ContextVar("credential", default=None)
+
+# 認証情報は引数にもファイルにも書かない。トークンは git から継承した環境変数だけで
+# 受け取り、許可した方式・ホスト以外からの問い合わせには何も答えない。
+_ASKPASS_SOURCE = """#!{python} -I
+import os
+import re
+import sys
+from urllib.parse import urlsplit
+
+ALLOWED_SCHEME = {scheme!r}
+ALLOWED_HOST = {host!r}
+
+
+def answer(prompt):
+    quoted = re.search(r"'([^']+)'", prompt)
+    if quoted is None:
+        return None
+    try:
+        target = urlsplit(quoted.group(1))
+        host = target.hostname
+    except ValueError:
+        return None
+    if target.scheme != ALLOWED_SCHEME:
+        return None
+    if host != ALLOWED_HOST:
+        return None
+    if prompt.startswith("Username"):
+        return "x-access-token"
+    if prompt.startswith("Password"):
+        return os.environ.get("GITHUB_TOKEN")
+    return None
+
+
+reply = answer(sys.argv[1] if len(sys.argv) == 2 else "")
+if not reply:
+    sys.exit(1)
+print(reply)
+"""
+
+
+@contextlib.contextmanager
+def _network_credential(host: str, scheme: str) -> Iterator[None]:
+    """GITHUB_TOKEN があるときだけ、fetch/push 用の一時 askpass を用意する。"""
+    token = os.environ.get("GITHUB_TOKEN", "").strip()
+    if not token:
+        # 未設定なら checkout が残した認証など、git の既定の方法に任せる。
+        yield
+        return
+    with tempfile.TemporaryDirectory(prefix="rss-askpass-") as temp:
+        script = Path(temp) / "askpass"
+        source = _ASKPASS_SOURCE.format(python=sys.executable, scheme=scheme, host=host)
+        descriptor = os.open(script, os.O_WRONLY | os.O_CREAT | os.O_EXCL, 0o700)
+        with open(descriptor, "w", encoding="utf-8") as stream:
+            stream.write(source)
+        reset = _CREDENTIAL.set(_Credential(str(script), token))
+        try:
+            yield
+        finally:
+            _CREDENTIAL.reset(reset)
+
+
+def _git_environment(command: str) -> dict[str, str]:
+    """トークンを fetch/push だけに渡し、それ以外の git からは取り除く。"""
+    environment = {
+        name: value for name, value in os.environ.items() if name != "GITHUB_TOKEN"
+    }
+    environment["GIT_TERMINAL_PROMPT"] = "0"
+    credential = _CREDENTIAL.get()
+    if credential is not None and command in ("fetch", "push"):
+        environment["GIT_ASKPASS"] = credential.askpass
+        environment["GITHUB_TOKEN"] = credential.token
+        # 認証ヘルパーがトークンをディスクへ保存しないよう、一覧を空にする。
+        index = int(environment.get("GIT_CONFIG_COUNT") or 0)
+        environment["GIT_CONFIG_COUNT"] = str(index + 1)
+        environment[f"GIT_CONFIG_KEY_{index}"] = "credential.helper"
+        environment[f"GIT_CONFIG_VALUE_{index}"] = ""
+    return environment
 
 
 def git(root: Path, *args: str) -> str:
@@ -34,18 +133,20 @@ def git(root: Path, *args: str) -> str:
             capture_output=True,
             text=True,
             timeout=60,
-            env={**os.environ, "GIT_TERMINAL_PROMPT": "0"},
+            env=_git_environment(args[0] if args else ""),
         )
     except (subprocess.SubprocessError, OSError) as error:
         raise PersistenceError("git_operation_failed") from error
     return result.stdout.strip()
 
 
-def merge_states(remote: dict, local: dict) -> dict:
+def merge_states(remote: dict[str, Any], local: dict[str, Any]) -> dict[str, Any]:
     validate_state(remote)
     validate_state(local)
 
-    def merge_snapshot(first: dict, second: dict, *, root: bool = False) -> dict:
+    def merge_snapshot(
+        first: dict[str, Any], second: dict[str, Any], *, root: bool = False
+    ) -> dict[str, Any]:
         merged = dict(first)
         special = (
             ("sent_guids", "last_checked", "version", "feeds")
@@ -66,7 +167,7 @@ def merge_states(remote: dict, local: dict) -> dict:
         ]
         try:
 
-            def timestamp(value):
+            def timestamp(value: str) -> datetime:
                 parsed = datetime.fromisoformat(value)
                 return (
                     parsed.replace(tzinfo=timezone.utc)
@@ -93,16 +194,41 @@ def merge_states(remote: dict, local: dict) -> dict:
             else:
                 merged["feeds"][feed_id] = feed_state
     validate_state(merged)
+    warn_oversized_state(merged)
     return merged
 
 
-def persist(root: Path) -> str:
+def _write_recovery(root: Path, local: dict[str, Any]) -> None:
+    """検証済みのローカル状態だけを残す。失敗しても push は続けられる。"""
+    try:
+        save_state(str(root / RECOVERY_PATH), local)
+    except (OSError, ValueError):
+        print(safe_diagnostic("recovery_write_failed"), file=sys.stderr)
+
+
+def persist(
+    root: Path,
+    *,
+    _allowed_askpass_host: str = "github.com",
+    _allowed_askpass_scheme: str = "https",
+) -> str:
     # A missing local file may mean the sender failed before creating anything.
     # It must not create/reset remote history.
     local_path = root / STATE_PATH
+    try:
+        reject_symlinks(local_path)
+    except OSError as error:
+        raise PersistenceError("state_path_unsafe") from error
     if not local_path.is_file():
         return "no_local_state"
     local = load_state(str(local_path))
+    # 通信中に強制終了されても送信済みの履歴を失わないよう、最初の git より前に残す。
+    _write_recovery(root, local)
+    with _network_credential(_allowed_askpass_host, _allowed_askpass_scheme):
+        return _publish(root, local)
+
+
+def _publish(root: Path, local: dict[str, Any]) -> str:
     last_error = "state_push_failed"
     for _ in range(MAX_ATTEMPTS):
         worktree = None
@@ -118,7 +244,7 @@ def persist(root: Path) -> str:
                     # no committed state. A concurrent deletion is not a reset.
                     if git(root, "ls-tree", "HEAD", "--", STATE_PATH):
                         raise PersistenceError("remote_state_missing")
-                    remote = {"sent_guids": [], "last_checked": None}
+                    remote: dict[str, Any] = {"sent_guids": [], "last_checked": None}
                 else:
                     remote = load_state(str(remote_path))
                 merged = merge_states(remote, local)
@@ -146,7 +272,7 @@ def persist(root: Path) -> str:
                     except PersistenceError:
                         pass
     # Only validated state is retained; no environment, logs or source tree.
-    save_state(str(root / RECOVERY_PATH), local)
+    _write_recovery(root, local)
     raise PersistenceError(last_error)
 
 

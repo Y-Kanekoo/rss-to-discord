@@ -90,6 +90,9 @@ class E2E10AuthenticatedGitTests(unittest.TestCase):
         real_run = subprocess.run
 
         def recording_run(command, **kwargs):
+            if command[1] != "-C":
+                # ローカルの git-http-backend は persist の処理ではない。
+                return real_run(command, **kwargs)
             token_given = "GITHUB_TOKEN" in kwargs.get("env", {})
             commands.append(([str(part) for part in command], token_given))
             return real_run(command, **kwargs)
